@@ -802,6 +802,13 @@
   "impact": "Low",
   "src": "Forex Factory calendar",
   "title": "German Buba President Nagel Speaks",
+  "ts": "2026-12-04T22:30+08:00"
+ },
+ {
+  "bank": "ECB",
+  "impact": "Low",
+  "src": "Forex Factory calendar",
+  "title": "German Buba President Nagel Speaks",
   "ts": "2026-12-04T23:30+08:00"
  }
 ]
