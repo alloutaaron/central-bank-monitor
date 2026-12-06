@@ -1093,7 +1093,7 @@
   ]
  },
  "FED-2026-12-09": {
-  "as_of": "2026-12-06",
+  "as_of": "2026-12-07",
   "basis": "Consensus forecast 4.25% (previous 4.00%)",
   "kind": "consensus",
   "label": "+25bp",
@@ -1324,7 +1324,7 @@
   ]
  },
  "RBA-2026-12-08": {
-  "as_of": "2026-12-06",
+  "as_of": "2026-12-07",
   "basis": "Consensus forecast 4.85% (previous 4.85%)",
   "kind": "consensus",
   "label": "Hold",
@@ -1520,7 +1520,7 @@
   ]
  },
  "RBNZ-2026-12-09": {
-  "as_of": "2026-12-06",
+  "as_of": "2026-12-07",
   "basis": "Consensus forecast 3.00% (previous 2.75%)",
   "kind": "consensus",
   "label": "+25bp",
