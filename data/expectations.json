@@ -1092,6 +1092,16 @@
    "Forex Factory calendar"
   ]
  },
+ "FED-2026-12-09": {
+  "as_of": "2026-12-06",
+  "basis": "Consensus forecast 4.25% (previous 4.00%)",
+  "kind": "consensus",
+  "label": "+25bp",
+  "move_bp": 25,
+  "outlets": [
+   "Forex Factory calendar"
+  ]
+ },
  "MAS-2025-01-24": {
   "as_of": "2025-01-24",
   "basis": "Markets positioned for an MAS easing pivot",
@@ -1313,6 +1323,16 @@
    "Forex Factory calendar"
   ]
  },
+ "RBA-2026-12-08": {
+  "as_of": "2026-12-06",
+  "basis": "Consensus forecast 4.85% (previous 4.85%)",
+  "kind": "consensus",
+  "label": "Hold",
+  "move_bp": 0,
+  "outlets": [
+   "Forex Factory calendar"
+  ]
+ },
  "RBI-2025-04-09": {
   "as_of": "2025-04-09",
   "basis": "Reuters poll: RBI to cut rates again on April 9",
@@ -1492,6 +1512,16 @@
   "as_of": "2026-10-28",
   "basis": "Consensus forecast 3.00% (previous 2.75%)",
   "frozen": true,
+  "kind": "consensus",
+  "label": "+25bp",
+  "move_bp": 25,
+  "outlets": [
+   "Forex Factory calendar"
+  ]
+ },
+ "RBNZ-2026-12-09": {
+  "as_of": "2026-12-06",
+  "basis": "Consensus forecast 3.00% (previous 2.75%)",
   "kind": "consensus",
   "label": "+25bp",
   "move_bp": 25,
