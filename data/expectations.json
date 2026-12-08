@@ -1093,8 +1093,9 @@
   ]
  },
  "FED-2026-12-09": {
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "basis": "Consensus forecast 4.25% (previous 4.00%)",
+  "frozen": true,
   "kind": "consensus",
   "label": "+25bp",
   "move_bp": 25,
@@ -1521,8 +1522,9 @@
   ]
  },
  "RBNZ-2026-12-09": {
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "basis": "Consensus forecast 3.00% (previous 2.75%)",
+  "frozen": true,
   "kind": "consensus",
   "label": "+25bp",
   "move_bp": 25,
