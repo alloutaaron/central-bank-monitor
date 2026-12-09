@@ -1,20 +1,20 @@
 {
- "checked": "2026-12-09T00:00+08:00",
+ "checked": "2026-12-10T00:00+08:00",
  "sites": {
   "BNM": {
-   "bytes": 265881,
+   "bytes": 265114,
    "status": 200
   },
   "BSP": {
-   "bytes": 155422,
+   "bytes": 155717,
    "status": 200
   },
   "RBA": {
-   "bytes": 60857,
+   "bytes": 61664,
    "status": 200
   },
   "RBNZ": {
-   "bytes": 31170,
+   "bytes": 31169,
    "status": 403
   }
  }
