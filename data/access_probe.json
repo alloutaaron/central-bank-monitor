@@ -1,8 +1,9 @@
 {
- "checked": "2026-12-12T00:02+08:00",
+ "checked": "2026-12-13T00:00+08:00",
  "sites": {
   "BNM": {
-   "error": "RetryError"
+   "bytes": 260105,
+   "status": 200
   },
   "BSP": {
    "bytes": 155717,
@@ -13,7 +14,7 @@
    "status": 200
   },
   "RBNZ": {
-   "bytes": 31169,
+   "bytes": 31173,
    "status": 403
   }
  }
