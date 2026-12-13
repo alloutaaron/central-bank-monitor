@@ -396,6 +396,16 @@
    "Forex Factory calendar"
   ]
  },
+ "BOE-2026-12-17": {
+  "as_of": "2026-12-13",
+  "basis": "Consensus forecast 4.25% (previous 4.00%)",
+  "kind": "consensus",
+  "label": "+25bp",
+  "move_bp": 25,
+  "outlets": [
+   "Forex Factory calendar"
+  ]
+ },
  "BOJ-2025-01-24": {
   "as_of": "2025-01-24",
   "basis": "Bloomberg and CNBC surveys: BoJ expected to raise rates",
@@ -527,6 +537,16 @@
   "kind": "consensus",
   "label": "Hold",
   "move_bp": 0,
+  "outlets": [
+   "Forex Factory calendar"
+  ]
+ },
+ "BOJ-2026-12-18": {
+  "as_of": "2026-12-13",
+  "basis": "Consensus forecast <1.50% (previous <1.25%)",
+  "kind": "consensus",
+  "label": "+25bp",
+  "move_bp": 25,
   "outlets": [
    "Forex Factory calendar"
   ]
