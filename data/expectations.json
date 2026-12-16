@@ -397,8 +397,9 @@
   ]
  },
  "BOE-2026-12-17": {
-  "as_of": "2026-12-16",
+  "as_of": "2026-12-17",
   "basis": "Consensus forecast 4.25% (previous 4.00%)",
+  "frozen": true,
   "kind": "consensus",
   "label": "+25bp",
   "move_bp": 25,
@@ -542,7 +543,7 @@
   ]
  },
  "BOJ-2026-12-18": {
-  "as_of": "2026-12-16",
+  "as_of": "2026-12-17",
   "basis": "Consensus forecast <1.50% (previous <1.25%)",
   "kind": "consensus",
   "label": "+25bp",
