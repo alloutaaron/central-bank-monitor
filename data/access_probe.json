@@ -1,19 +1,20 @@
 {
- "checked": "2026-12-16T00:00+08:00",
+ "checked": "2026-12-17T00:00+08:00",
  "sites": {
   "BNM": {
-   "error": "TooManyRedirects"
+   "bytes": 5547,
+   "status": 403
   },
   "BSP": {
-   "bytes": 155717,
+   "bytes": 155706,
    "status": 200
   },
   "RBA": {
-   "bytes": 60622,
+   "bytes": 59881,
    "status": 200
   },
   "RBNZ": {
-   "bytes": 31167,
+   "bytes": 31168,
    "status": 403
   }
  }
