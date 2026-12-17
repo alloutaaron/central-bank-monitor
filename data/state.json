@@ -67,7 +67,7 @@
  ],
  "hourly_last": "2026-12-17T16:17+08:00",
  "language_last_run": "2026-10-30T06:15+08:00",
- "last_refresh": "2026-12-17T16:46+08:00",
+ "last_refresh": "2026-12-17T17:02+08:00",
  "probe_day": "2026-12-17",
  "processed_docs": [
   "doc-0040329e474488dc",
@@ -208,6 +208,7 @@
   "doc-4b96f006b492ba0f",
   "doc-4bf7b997be7cc55c",
   "doc-4c54e5e546087b05",
+  "doc-4c577316a5055d6c",
   "doc-4c73956b2a6ff37c",
   "doc-4d69de377e4ce230",
   "doc-4daeed79dccbcce3",
