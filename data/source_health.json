@@ -1,17 +1,17 @@
 {
  "BI:bi-rate": {
-  "last_ok": "2026-12-17T23:26:32+08:00",
-  "last_run": "2026-12-17T23:26:50+08:00",
+  "last_ok": "2026-12-17T23:33:04+08:00",
+  "last_run": "2026-12-17T23:33:21+08:00",
   "ok": true
  },
  "BIS:policy-rates": {
-  "last_ok": "2026-12-17T23:26:18+08:00",
-  "last_run": "2026-12-17T23:26:50+08:00",
+  "last_ok": "2026-12-17T23:32:51+08:00",
+  "last_run": "2026-12-17T23:33:21+08:00",
   "ok": true
  },
  "BNM:api": {
-  "last_ok": "2026-12-17T23:26:14+08:00",
-  "last_run": "2026-12-17T23:26:50+08:00",
+  "last_ok": "2026-12-17T23:32:45+08:00",
+  "last_run": "2026-12-17T23:33:21+08:00",
   "ok": true
  },
  "BNM:official-doc": {
@@ -22,7 +22,7 @@
  "BNM:official-list": {
   "error": "HTTP 403 for https://www.bnm.gov.my/speeches-interviews",
   "last_ok": "2026-12-14T17:45:38+08:00",
-  "last_run": "2026-12-17T23:26:50+08:00",
+  "last_run": "2026-12-17T23:33:21+08:00",
   "ok": false
  },
  "BNM:schedule-parser": {
@@ -31,13 +31,13 @@
   "ok": false
  },
  "BOE:bank-rate": {
-  "last_ok": "2026-12-17T23:23:41+08:00",
-  "last_run": "2026-12-17T23:26:50+08:00",
+  "last_ok": "2026-12-17T23:32:42+08:00",
+  "last_run": "2026-12-17T23:33:21+08:00",
   "ok": true
  },
  "BOE:mpc-dates": {
-  "last_ok": "2026-12-17T23:16:03+08:00",
-  "last_run": "2026-12-17T23:26:50+08:00",
+  "last_ok": "2026-12-17T23:30:58+08:00",
+  "last_run": "2026-12-17T23:33:21+08:00",
   "ok": true
  },
  "BOE:official-doc": {
@@ -46,18 +46,18 @@
   "ok": true
  },
  "BOE:official-rss": {
-  "last_ok": "2026-12-17T23:15:52+08:00",
-  "last_run": "2026-12-17T23:26:50+08:00",
+  "last_ok": "2026-12-17T23:30:52+08:00",
+  "last_run": "2026-12-17T23:33:21+08:00",
   "ok": true
  },
  "BOJ:mpm-schedule": {
-  "last_ok": "2026-12-17T23:26:29+08:00",
-  "last_run": "2026-12-17T23:26:50+08:00",
+  "last_ok": "2026-12-17T23:33:00+08:00",
+  "last_run": "2026-12-17T23:33:21+08:00",
   "ok": true
  },
  "BOJ:mpm-schedule-past": {
-  "last_ok": "2026-12-17T23:26:29+08:00",
-  "last_run": "2026-12-17T23:26:50+08:00",
+  "last_ok": "2026-12-17T23:33:00+08:00",
+  "last_run": "2026-12-17T23:33:21+08:00",
   "ok": true
  },
  "BOJ:official-doc": {
@@ -66,26 +66,24 @@
   "ok": true
  },
  "BOJ:official-list": {
-  "last_ok": "2026-12-17T23:15:54+08:00",
-  "last_run": "2026-12-17T23:26:50+08:00",
+  "last_ok": "2026-12-17T23:30:54+08:00",
+  "last_run": "2026-12-17T23:33:21+08:00",
   "ok": true
  },
  "BOJ:statements": {
-  "last_ok": "2026-12-17T23:26:19+08:00",
-  "last_run": "2026-12-17T23:26:50+08:00",
+  "last_ok": "2026-12-17T23:32:52+08:00",
+  "last_run": "2026-12-17T23:33:21+08:00",
   "ok": true
  },
  "BOK:base-rate": {
-  "error": "RetryError: HTTPSConnectionPool(host='www.bok.or.kr', port=443): Max retries exceeded with url: /portal/singl/baseRate/list.do?dataSeCd=01&menuNo=200643 (Caused by ResponseError('too many 502 error responses'))",
-  "last_ok": "2026-12-17T23:02:19+08:00",
-  "last_run": "2026-12-17T23:26:50+08:00",
-  "ok": false
+  "last_ok": "2026-12-17T23:32:43+08:00",
+  "last_run": "2026-12-17T23:33:21+08:00",
+  "ok": true
  },
  "BOK:schedule": {
-  "error": "RetryError: HTTPSConnectionPool(host='www.bok.or.kr', port=443): Max retries exceeded with url: /portal/singl/crncyPolicyDrcMtg/listYear.do?mtgSe=A&menuNo=200755&pYear=2027 (Caused by ResponseError('too many 502 error responses'))",
-  "last_ok": "2026-12-17T23:00:57+08:00",
-  "last_run": "2026-12-17T23:26:50+08:00",
-  "ok": false
+  "last_ok": "2026-12-17T23:31:00+08:00",
+  "last_run": "2026-12-17T23:33:21+08:00",
+  "ok": true
  },
  "BOK:schedule-parser": {
   "error": "no dates found on the official page (layout change?)",
@@ -93,23 +91,23 @@
   "ok": false
  },
  "BOT:mpc-schedule": {
-  "last_ok": "2026-12-17T23:26:29+08:00",
-  "last_run": "2026-12-17T23:26:50+08:00",
+  "last_ok": "2026-12-17T23:33:01+08:00",
+  "last_run": "2026-12-17T23:33:21+08:00",
   "ok": true
  },
  "BOT:policy-rate": {
-  "last_ok": "2026-12-17T23:26:16+08:00",
-  "last_run": "2026-12-17T23:26:50+08:00",
+  "last_ok": "2026-12-17T23:32:49+08:00",
+  "last_run": "2026-12-17T23:33:21+08:00",
   "ok": true
  },
  "BOT:policy-rate-xlsx": {
-  "last_ok": "2026-12-17T23:26:16+08:00",
-  "last_run": "2026-12-17T23:26:50+08:00",
+  "last_ok": "2026-12-17T23:32:49+08:00",
+  "last_run": "2026-12-17T23:33:21+08:00",
   "ok": true
  },
  "CBC:decision-page": {
-  "last_ok": "2026-12-17T23:23:13+08:00",
-  "last_run": "2026-12-17T23:26:50+08:00",
+  "last_ok": "2026-12-17T23:31:18+08:00",
+  "last_run": "2026-12-17T23:33:21+08:00",
   "ok": true
  },
  "CBC:official-doc": {
@@ -118,18 +116,18 @@
   "ok": true
  },
  "CBC:official-list": {
-  "last_ok": "2026-12-17T23:16:03+08:00",
-  "last_run": "2026-12-17T23:26:50+08:00",
+  "last_ok": "2026-12-17T23:30:57+08:00",
+  "last_run": "2026-12-17T23:33:21+08:00",
   "ok": true
  },
  "CBC:press-releases": {
-  "last_ok": "2026-12-17T23:26:43+08:00",
-  "last_run": "2026-12-17T23:26:50+08:00",
+  "last_ok": "2026-12-17T23:33:14+08:00",
+  "last_run": "2026-12-17T23:33:21+08:00",
   "ok": true
  },
  "CBC:release-page": {
-  "last_ok": "2026-12-17T23:26:50+08:00",
-  "last_run": "2026-12-17T23:26:50+08:00",
+  "last_ok": "2026-12-17T23:33:19+08:00",
+  "last_run": "2026-12-17T23:33:21+08:00",
   "ok": true
  },
  "CBC:schedule-parser": {
@@ -143,18 +141,18 @@
   "ok": true
  },
  "ECB:accounts": {
-  "last_ok": "2026-12-17T23:26:28+08:00",
-  "last_run": "2026-12-17T23:26:50+08:00",
+  "last_ok": "2026-12-17T23:33:00+08:00",
+  "last_run": "2026-12-17T23:33:21+08:00",
   "ok": true
  },
  "ECB:calendar": {
-  "last_ok": "2026-12-17T23:16:03+08:00",
-  "last_run": "2026-12-17T23:26:50+08:00",
+  "last_ok": "2026-12-17T23:30:57+08:00",
+  "last_run": "2026-12-17T23:33:21+08:00",
   "ok": true
  },
  "ECB:data-api": {
-  "last_ok": "2026-12-17T23:23:41+08:00",
-  "last_run": "2026-12-17T23:26:50+08:00",
+  "last_ok": "2026-12-17T23:32:41+08:00",
+  "last_run": "2026-12-17T23:33:21+08:00",
   "ok": true
  },
  "ECB:decision": {
@@ -163,8 +161,8 @@
   "ok": true
  },
  "ECB:decisions-archive": {
-  "last_ok": "2026-12-17T23:26:28+08:00",
-  "last_run": "2026-12-17T23:26:50+08:00",
+  "last_ok": "2026-12-17T23:33:00+08:00",
+  "last_run": "2026-12-17T23:33:21+08:00",
   "ok": true
  },
  "ECB:official-doc": {
@@ -173,23 +171,23 @@
   "ok": true
  },
  "ECB:official-rss": {
-  "last_ok": "2026-12-17T23:15:51+08:00",
-  "last_run": "2026-12-17T23:26:50+08:00",
+  "last_ok": "2026-12-17T23:30:51+08:00",
+  "last_run": "2026-12-17T23:33:21+08:00",
   "ok": true
  },
  "ECB:press-releases": {
-  "last_ok": "2026-12-17T23:26:17+08:00",
-  "last_run": "2026-12-17T23:26:50+08:00",
+  "last_ok": "2026-12-17T23:32:50+08:00",
+  "last_run": "2026-12-17T23:33:21+08:00",
   "ok": true
  },
  "ECB:statements": {
-  "last_ok": "2026-12-17T23:26:28+08:00",
-  "last_run": "2026-12-17T23:26:50+08:00",
+  "last_ok": "2026-12-17T23:33:00+08:00",
+  "last_run": "2026-12-17T23:33:21+08:00",
   "ok": true
  },
  "FED:calendar": {
-  "last_ok": "2026-12-17T23:26:28+08:00",
-  "last_run": "2026-12-17T23:26:50+08:00",
+  "last_ok": "2026-12-17T23:32:59+08:00",
+  "last_run": "2026-12-17T23:33:21+08:00",
   "ok": true
  },
  "FED:official-doc": {
@@ -198,13 +196,13 @@
   "ok": true
  },
  "FED:official-rss": {
-  "last_ok": "2026-12-17T23:15:51+08:00",
-  "last_run": "2026-12-17T23:26:50+08:00",
+  "last_ok": "2026-12-17T23:30:50+08:00",
+  "last_run": "2026-12-17T23:33:21+08:00",
   "ok": true
  },
  "FED:rate-history": {
-  "last_ok": "2026-12-17T23:23:13+08:00",
-  "last_run": "2026-12-17T23:26:50+08:00",
+  "last_ok": "2026-12-17T23:31:19+08:00",
+  "last_run": "2026-12-17T23:33:21+08:00",
   "ok": true
  },
  "HKMA:base-rate": {
@@ -218,23 +216,23 @@
   "ok": true
  },
  "HKMA:official-rss": {
-  "last_ok": "2026-12-17T23:15:53+08:00",
-  "last_run": "2026-12-17T23:26:50+08:00",
+  "last_ok": "2026-12-17T23:30:53+08:00",
+  "last_run": "2026-12-17T23:33:21+08:00",
   "ok": true
  },
  "HKMA:press-releases": {
-  "last_ok": "2026-12-17T23:26:20+08:00",
-  "last_run": "2026-12-17T23:26:50+08:00",
+  "last_ok": "2026-12-17T23:32:54+08:00",
+  "last_run": "2026-12-17T23:33:21+08:00",
   "ok": true
  },
  "HKMA:press-rss": {
-  "last_ok": "2026-12-17T23:26:50+08:00",
-  "last_run": "2026-12-17T23:26:50+08:00",
+  "last_ok": "2026-12-17T23:33:21+08:00",
+  "last_run": "2026-12-17T23:33:21+08:00",
   "ok": true
  },
  "MAS:past-decisions": {
-  "last_ok": "2026-12-17T23:26:33+08:00",
-  "last_run": "2026-12-17T23:26:50+08:00",
+  "last_ok": "2026-12-17T23:33:04+08:00",
+  "last_run": "2026-12-17T23:33:21+08:00",
   "ok": true
  },
  "MAS:schedule-parser": {
@@ -398,8 +396,8 @@
   "ok": true
  },
  "PBOC:lpr-history": {
-  "last_ok": "2026-12-17T23:26:28+08:00",
-  "last_run": "2026-12-17T23:26:50+08:00",
+  "last_ok": "2026-12-17T23:32:59+08:00",
+  "last_run": "2026-12-17T23:33:21+08:00",
   "ok": true
  },
  "PBOC:official-doc": {
@@ -408,23 +406,23 @@
   "ok": true
  },
  "PBOC:official-list": {
-  "last_ok": "2026-12-17T23:16:00+08:00",
-  "last_run": "2026-12-17T23:26:50+08:00",
+  "last_ok": "2026-12-17T23:30:55+08:00",
+  "last_run": "2026-12-17T23:33:21+08:00",
   "ok": true
  },
  "PBOC:omo": {
-  "last_ok": "2026-12-17T23:26:26+08:00",
-  "last_run": "2026-12-17T23:26:50+08:00",
+  "last_ok": "2026-12-17T23:32:57+08:00",
+  "last_run": "2026-12-17T23:33:21+08:00",
   "ok": true
  },
  "PBOC:omo-list": {
-  "last_ok": "2026-12-17T23:26:24+08:00",
-  "last_run": "2026-12-17T23:26:50+08:00",
+  "last_ok": "2026-12-17T23:32:55+08:00",
+  "last_run": "2026-12-17T23:33:21+08:00",
   "ok": true
  },
  "RBA:cash-rate": {
-  "last_ok": "2026-12-17T23:26:30+08:00",
-  "last_run": "2026-12-17T23:26:50+08:00",
+  "last_ok": "2026-12-17T23:33:01+08:00",
+  "last_run": "2026-12-17T23:33:21+08:00",
   "ok": true
  },
  "RBA:official-doc": {
@@ -433,13 +431,13 @@
   "ok": true
  },
  "RBA:official-rss": {
-  "last_ok": "2026-12-17T23:15:54+08:00",
-  "last_run": "2026-12-17T23:26:50+08:00",
+  "last_ok": "2026-12-17T23:30:54+08:00",
+  "last_run": "2026-12-17T23:33:21+08:00",
   "ok": true
  },
  "RBI:policy-page": {
-  "last_ok": "2026-12-17T23:26:31+08:00",
-  "last_run": "2026-12-17T23:26:50+08:00",
+  "last_ok": "2026-12-17T23:33:02+08:00",
+  "last_run": "2026-12-17T23:33:21+08:00",
   "ok": true
  },
  "SBV:official-doc": {
@@ -453,13 +451,13 @@
   "ok": true
  },
  "TELEGRAM:WalterBloomberg": {
-  "last_ok": "2026-12-17T23:15:28+08:00",
-  "last_run": "2026-12-17T23:26:50+08:00",
+  "last_ok": "2026-12-17T23:30:50+08:00",
+  "last_run": "2026-12-17T23:33:21+08:00",
   "ok": true
  },
  "TELEGRAM:firstsquaw": {
-  "last_ok": "2026-12-17T23:15:25+08:00",
-  "last_run": "2026-12-17T23:26:50+08:00",
+  "last_ok": "2026-12-17T23:30:44+08:00",
+  "last_run": "2026-12-17T23:33:21+08:00",
   "ok": true
  }
 }
