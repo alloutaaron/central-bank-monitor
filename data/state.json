@@ -67,8 +67,8 @@
  ],
  "hourly_last": "2026-12-18T23:32+08:00",
  "language_last_run": "2026-10-30T06:15+08:00",
- "last_refresh": "2026-12-18T23:46+08:00",
- "probe_day": "2026-12-18",
+ "last_refresh": "2026-12-19T00:03+08:00",
+ "probe_day": "2026-12-19",
  "processed_docs": [
   "doc-0040329e474488dc",
   "doc-01a5c416ba7047a4",
@@ -427,6 +427,7 @@
   "doc-ced38aab47980a9f",
   "doc-cf400f3fa8e4f6a2",
   "doc-d03dd2cf54f920f5",
+  "doc-d1348b25bed639cb",
   "doc-d20641bd2968a7aa",
   "doc-d216e470ffe76765",
   "doc-d2573e81c6e91aa3",
