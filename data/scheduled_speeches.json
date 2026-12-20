@@ -971,5 +971,12 @@
   "src": "Forex Factory calendar",
   "title": "BOJ Press Conference",
   "ts": "2026-12-18T14:30+08:00"
+ },
+ {
+  "bank": "BOJ",
+  "impact": "High",
+  "src": "Forex Factory calendar",
+  "title": "BOJ Gov Ueda Speaks",
+  "ts": "2026-12-24T09:05+08:00"
  }
 ]
