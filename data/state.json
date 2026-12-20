@@ -65,9 +65,9 @@
   "RBNZ-2025-10-08",
   "RBNZ-2026-04-08"
  ],
- "hourly_last": "2026-12-20T22:17+08:00",
+ "hourly_last": "2026-12-20T23:17+08:00",
  "language_last_run": "2026-10-30T06:15+08:00",
- "last_refresh": "2026-12-20T23:02+08:00",
+ "last_refresh": "2026-12-20T23:17+08:00",
  "probe_day": "2026-12-20",
  "processed_docs": [
   "doc-0040329e474488dc",
@@ -4562,6 +4562,7 @@
   "nw-adcc060ee75692df",
   "nw-add7c233c6c5a97a",
   "nw-add8aa1a59960765",
+  "nw-ade8e3fef65a7698",
   "nw-adf71a1c5257c39d",
   "nw-adfb7ec622155bd2",
   "nw-ae02a92483d62b5a",
@@ -4582,6 +4583,7 @@
   "nw-ae8935560ac60180",
   "nw-ae9e338191240ce4",
   "nw-aea3be2964880524",
+  "nw-aea695e9fc5cef18",
   "nw-aeb1769735a62148",
   "nw-aed3c102e55715f3",
   "nw-aeeae3b681c13c79",
