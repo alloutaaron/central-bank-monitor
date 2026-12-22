@@ -49,6 +49,66 @@
    "level": "0.75"
   }
  },
+ "cbc": {
+  "https://www.cbc.gov.tw/en/cp-448-181205-ebbaf-2.html": {
+   "date": "2025-03-20",
+   "text": "keep the discount rate, the rate on refinancing of secured loans, and the rate on temporary accommodations unchanged at 2%, 2.375%, and 4.25%, respectively"
+  },
+  "https://www.cbc.gov.tw/en/cp-448-182662-b5738-2.html": {
+   "date": "2025-06-19",
+   "text": "keep the discount rate, the rate on refinancing of secured loans, and the rate on temporary accommodations unchanged at 2%, 2.375%, and 4.25%, respectively"
+  },
+  "https://www.cbc.gov.tw/en/cp-448-184103-86b4d-2.html": {
+   "date": "2025-09-18",
+   "text": "keep the discount rate, the rate on refinancing of secured loans, and the rate on temporary accommodations unchanged at 2%, 2.375%, and 4.25%, respectively"
+  },
+  "https://www.cbc.gov.tw/en/cp-448-189518-553d0-2.html": {
+   "date": "2025-12-18",
+   "text": "keep the discount rate, the rate on refinancing of secured loans, and the rate on temporary accommodations unchanged at 2%, 2.375%, and 4.25%, respectively"
+  },
+  "https://www.cbc.gov.tw/en/cp-448-190973-c2e5d-2.html": {
+   "date": "2026-03-19",
+   "text": "keep the discount rate, the rate on refinancing of secured loans, and the rate on temporary accommodations unchanged at 2%, 2.375%, and 4.25%, respectively"
+  },
+  "https://www.cbc.gov.tw/en/cp-448-192435-024f3-2.html": {
+   "date": "2026-06-18",
+   "text": "keep the policy rates unchanged At the meeting today, the Board considered the totality of information on the economic and financial conditions at home and abroad. With the domestic inflation outlook projected to remain moderate and the domestic economy expected to post solid growth, the Bank, taking a prudent approach to the uncertainty surrounding the global economic and financial outlook and the potential impact of the Middle East conflict on domestic prices and the economy, judged that a rate hold would help sustain sound economic and financial development on the whole. The Board decided to keep the discount rate, the rate on refinancing of secured loans, and the rate on temporary accommodations unchanged at 2%, 2.375%, and 4.25%, respectively"
+  },
+  "https://www.cbc.gov.tw/en/cp-448-192883-c5fa1-2.html": {
+   "date": "2026-09-17",
+   "text": "keep the policy rates unchanged At the meeting today, the Board considered the totality of information on the economic and financial conditions at home and abroad. Domestic inflation was expected to remain contained this year and would likely ease to below 2% next year, and the domestic economy was projected to expand at a solid pace. Against this background, and taking a prudent approach to the uncertainty surrounding the global economic and financial outlook and the potential impact of the Middle East conflict on domestic prices and the economy, the Board judged that a rate hold would help sustain sound economic and financial development on the whole. The Board decided to keep the discount rate, the rate on refinancing of secured loans, and the rate on temporary accommodations unchanged at 2%, 2.375%, and 4.25%, respectively"
+  },
+  "https://www.cbc.gov.tw/en/cp-448-197377-c4caa-2.html": {
+   "date": "2026-12-17",
+   "text": "raise the discount rate, the rate on refinancing of secured loans, and the rate on temporary accommodations by 0.125 percentage points from 2%, 2.375%, and 4.25% to 2.125%, 2.5%, and 4.375%, respectively, effective December 18, 2026"
+  }
+ },
+ "cbc_schedule": {
+  "https://www.cbc.gov.tw/en/cp-448-179787-d66de-2.html": {
+   "dates": [
+    "2025-03-20",
+    "2025-06-19",
+    "2025-09-18",
+    "2025-12-18"
+   ]
+  },
+  "https://www.cbc.gov.tw/en/cp-448-189515-f1342-2.html": {
+   "dates": [
+    "2026-03-19",
+    "2026-06-18",
+    "2026-09-17",
+    "2026-12-17"
+   ]
+  },
+  "https://www.cbc.gov.tw/en/cp-448-197356-7c510-2.html": {
+   "dates": [
+    "2027-03-18",
+    "2027-06-17",
+    "2027-09-23",
+    "2027-12-16"
+   ]
+  }
+ },
  "ecb": {
   "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261029~9a493adf17.en.html": {
    "level": "2.50"
@@ -195,5 +255,8 @@
     "date": "2026-12-21"
    }
   ]
+ },
+ "rbi_observed": {
+  "2026-12-04": 6.0
  }
 }

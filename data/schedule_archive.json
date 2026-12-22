@@ -1,0 +1,1508 @@
+{
+ "BI": {
+  "2026-04-22": {
+   "date": "2026-04-22",
+   "days": "21-22",
+   "flags": [],
+   "src": "https://www.bi.go.id/en/statistik/indikator/bi-rate.aspx",
+   "verified": "2026-10-22"
+  },
+  "2026-05-20": {
+   "date": "2026-05-20",
+   "days": "19-20",
+   "flags": [],
+   "src": "https://www.bi.go.id/en/statistik/indikator/bi-rate.aspx",
+   "verified": "2026-10-22"
+  },
+  "2026-06-09": {
+   "date": "2026-06-09",
+   "flags": [],
+   "src": "https://www.bi.go.id/en/statistik/indikator/bi-rate.aspx"
+  },
+  "2026-06-18": {
+   "date": "2026-06-18",
+   "days": "17-18",
+   "flags": [],
+   "src": "https://www.bi.go.id/en/statistik/indikator/bi-rate.aspx",
+   "verified": "2026-10-22"
+  },
+  "2026-07-22": {
+   "date": "2026-07-22",
+   "days": "21-22",
+   "flags": [],
+   "src": "https://www.bi.go.id/en/statistik/indikator/bi-rate.aspx",
+   "verified": "2026-10-22"
+  },
+  "2026-08-19": {
+   "date": "2026-08-19",
+   "days": "18-19",
+   "flags": [],
+   "src": "https://www.bi.go.id/en/statistik/indikator/bi-rate.aspx",
+   "verified": "2026-10-22"
+  },
+  "2026-09-23": {
+   "date": "2026-09-23",
+   "days": "22-23",
+   "flags": [],
+   "src": "https://www.bi.go.id/en/statistik/indikator/bi-rate.aspx",
+   "verified": "2026-10-22"
+  },
+  "2026-10-21": {
+   "date": "2026-10-21",
+   "days": "20-21",
+   "flags": [],
+   "src": "https://www.bi.go.id/en/statistik/indikator/bi-rate.aspx",
+   "verified": "2026-10-22"
+  },
+  "2026-11-18": {
+   "date": "2026-11-18",
+   "days": "17-18",
+   "flags": [],
+   "src": "https://www.bi.go.id/en/statistik/indikator/bi-rate.aspx",
+   "verified": "2026-10-22"
+  },
+  "2026-12-16": {
+   "date": "2026-12-16",
+   "days": "15-16",
+   "flags": [],
+   "src": "https://www.bi.go.id/en/statistik/indikator/bi-rate.aspx",
+   "verified": "2026-10-22"
+  }
+ },
+ "BNM": {
+  "2025-01-22": {
+   "date": "2025-01-22",
+   "flags": [],
+   "src": "https://api.bnm.gov.my/public/opr/year/2025"
+  },
+  "2025-03-06": {
+   "date": "2025-03-06",
+   "flags": [],
+   "src": "https://api.bnm.gov.my/public/opr/year/2025"
+  },
+  "2025-05-08": {
+   "date": "2025-05-08",
+   "flags": [],
+   "src": "https://api.bnm.gov.my/public/opr/year/2025"
+  },
+  "2025-07-09": {
+   "date": "2025-07-09",
+   "flags": [],
+   "src": "https://api.bnm.gov.my/public/opr/year/2025"
+  },
+  "2025-09-04": {
+   "date": "2025-09-04",
+   "flags": [],
+   "src": "https://api.bnm.gov.my/public/opr/year/2025"
+  },
+  "2025-11-06": {
+   "date": "2025-11-06",
+   "flags": [],
+   "src": "https://api.bnm.gov.my/public/opr/year/2025"
+  },
+  "2026-01-22": {
+   "date": "2026-01-22",
+   "flags": [],
+   "src": "https://api.bnm.gov.my/public/opr/year/2026",
+   "verified": "2026-10-22"
+  },
+  "2026-03-05": {
+   "date": "2026-03-05",
+   "flags": [],
+   "src": "https://api.bnm.gov.my/public/opr/year/2026",
+   "verified": "2026-10-22"
+  },
+  "2026-05-07": {
+   "date": "2026-05-07",
+   "flags": [],
+   "src": "https://api.bnm.gov.my/public/opr/year/2026",
+   "verified": "2026-10-22"
+  },
+  "2026-07-09": {
+   "date": "2026-07-09",
+   "flags": [],
+   "src": "https://api.bnm.gov.my/public/opr/year/2026",
+   "verified": "2026-10-22"
+  },
+  "2026-09-03": {
+   "date": "2026-09-03",
+   "flags": [],
+   "src": "https://api.bnm.gov.my/public/opr/year/2026",
+   "verified": "2026-10-22"
+  },
+  "2026-11-05": {
+   "date": "2026-11-05",
+   "flags": [],
+   "src": "https://api.bnm.gov.my/public/opr/year/2026",
+   "verified": "2026-10-22"
+  }
+ },
+ "BOE": {
+  "2027-02-04": {
+   "date": "2027-02-04",
+   "flags": [
+    "MPR"
+   ],
+   "src": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates"
+  },
+  "2027-03-18": {
+   "date": "2027-03-18",
+   "flags": [],
+   "src": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates"
+  },
+  "2027-04-29": {
+   "date": "2027-04-29",
+   "flags": [
+    "MPR"
+   ],
+   "src": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates"
+  },
+  "2027-06-17": {
+   "date": "2027-06-17",
+   "flags": [],
+   "src": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates"
+  },
+  "2027-07-29": {
+   "date": "2027-07-29",
+   "flags": [
+    "MPR"
+   ],
+   "src": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates"
+  },
+  "2027-09-16": {
+   "date": "2027-09-16",
+   "flags": [],
+   "src": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates"
+  },
+  "2027-11-04": {
+   "date": "2027-11-04",
+   "flags": [
+    "MPR"
+   ],
+   "src": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates"
+  },
+  "2027-12-16": {
+   "date": "2027-12-16",
+   "flags": [],
+   "src": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates"
+  },
+  "2028-02-03": {
+   "date": "2028-02-03",
+   "flags": [
+    "MPR",
+    "Provisional"
+   ],
+   "src": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates"
+  },
+  "2028-03-09": {
+   "date": "2028-03-09",
+   "flags": [
+    "Provisional"
+   ],
+   "src": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates"
+  },
+  "2028-04-27": {
+   "date": "2028-04-27",
+   "flags": [
+    "MPR",
+    "Provisional"
+   ],
+   "src": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates"
+  },
+  "2028-06-15": {
+   "date": "2028-06-15",
+   "flags": [
+    "Provisional"
+   ],
+   "src": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates"
+  },
+  "2028-08-03": {
+   "date": "2028-08-03",
+   "flags": [
+    "MPR",
+    "Provisional"
+   ],
+   "src": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates"
+  },
+  "2028-09-21": {
+   "date": "2028-09-21",
+   "flags": [
+    "Provisional"
+   ],
+   "src": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates"
+  },
+  "2028-11-02": {
+   "date": "2028-11-02",
+   "flags": [
+    "MPR",
+    "Provisional"
+   ],
+   "src": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates"
+  },
+  "2028-12-14": {
+   "date": "2028-12-14",
+   "flags": [
+    "Provisional"
+   ],
+   "src": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates"
+  }
+ },
+ "BOJ": {
+  "2025-01-24": {
+   "date": "2025-01-24",
+   "days": "23-24",
+   "flags": [],
+   "src": "https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm"
+  },
+  "2025-03-19": {
+   "date": "2025-03-19",
+   "days": "18-19",
+   "flags": [],
+   "src": "https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm"
+  },
+  "2025-05-01": {
+   "date": "2025-05-01",
+   "days": "30-1",
+   "flags": [],
+   "src": "https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm"
+  },
+  "2025-06-17": {
+   "date": "2025-06-17",
+   "days": "16-17",
+   "flags": [],
+   "src": "https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm"
+  },
+  "2025-07-31": {
+   "date": "2025-07-31",
+   "days": "30-31",
+   "flags": [],
+   "src": "https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm"
+  },
+  "2025-09-19": {
+   "date": "2025-09-19",
+   "days": "18-19",
+   "flags": [],
+   "src": "https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm"
+  },
+  "2025-10-30": {
+   "date": "2025-10-30",
+   "days": "29-30",
+   "flags": [],
+   "src": "https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm"
+  },
+  "2025-12-19": {
+   "date": "2025-12-19",
+   "days": "18-19",
+   "flags": [],
+   "src": "https://www.boj.or.jp/en/mopo/mpmsche_minu/past.htm"
+  },
+  "2026-01-23": {
+   "date": "2026-01-23",
+   "days": "22-23",
+   "flags": [],
+   "src": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
+  },
+  "2026-03-19": {
+   "date": "2026-03-19",
+   "days": "18-19",
+   "flags": [],
+   "src": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
+  },
+  "2026-04-28": {
+   "date": "2026-04-28",
+   "days": "27-28",
+   "flags": [],
+   "src": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
+  },
+  "2026-06-16": {
+   "date": "2026-06-16",
+   "days": "15-16",
+   "flags": [],
+   "src": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
+  },
+  "2026-07-31": {
+   "date": "2026-07-31",
+   "days": "30-31",
+   "flags": [],
+   "src": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
+  },
+  "2026-09-18": {
+   "date": "2026-09-18",
+   "days": "17-18",
+   "flags": [],
+   "src": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
+  },
+  "2026-10-30": {
+   "date": "2026-10-30",
+   "days": "29-30",
+   "flags": [],
+   "src": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
+  },
+  "2026-12-18": {
+   "date": "2026-12-18",
+   "days": "17-18",
+   "flags": [],
+   "src": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
+  },
+  "2027-01-22": {
+   "date": "2027-01-22",
+   "days": "21-22",
+   "flags": [],
+   "src": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
+  },
+  "2027-03-18": {
+   "date": "2027-03-18",
+   "days": "17-18",
+   "flags": [],
+   "src": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
+  },
+  "2027-04-28": {
+   "date": "2027-04-28",
+   "days": "27-28",
+   "flags": [],
+   "src": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
+  },
+  "2027-06-11": {
+   "date": "2027-06-11",
+   "days": "10-11",
+   "flags": [],
+   "src": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
+  },
+  "2027-07-22": {
+   "date": "2027-07-22",
+   "days": "21-22",
+   "flags": [],
+   "src": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
+  },
+  "2027-09-22": {
+   "date": "2027-09-22",
+   "days": "21-22",
+   "flags": [],
+   "src": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
+  },
+  "2027-10-29": {
+   "date": "2027-10-29",
+   "days": "28-29",
+   "flags": [],
+   "src": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
+  },
+  "2027-12-17": {
+   "date": "2027-12-17",
+   "days": "16-17",
+   "flags": [],
+   "src": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
+  }
+ },
+ "BOK": {
+  "2025-01-16": {
+   "date": "2025-01-16",
+   "flags": [],
+   "src": "https://www.bok.or.kr/portal/singl/crncyPolicyDrcMtg/listYear.do?mtgSe=A&menuNo=200755&pYear=2025"
+  },
+  "2025-02-25": {
+   "date": "2025-02-25",
+   "flags": [],
+   "src": "https://www.bok.or.kr/portal/singl/crncyPolicyDrcMtg/listYear.do?mtgSe=A&menuNo=200755&pYear=2025"
+  },
+  "2025-04-17": {
+   "date": "2025-04-17",
+   "flags": [],
+   "src": "https://www.bok.or.kr/portal/singl/crncyPolicyDrcMtg/listYear.do?mtgSe=A&menuNo=200755&pYear=2025"
+  },
+  "2025-05-29": {
+   "date": "2025-05-29",
+   "flags": [],
+   "src": "https://www.bok.or.kr/portal/singl/crncyPolicyDrcMtg/listYear.do?mtgSe=A&menuNo=200755&pYear=2025"
+  },
+  "2025-07-10": {
+   "date": "2025-07-10",
+   "flags": [],
+   "src": "https://www.bok.or.kr/portal/singl/crncyPolicyDrcMtg/listYear.do?mtgSe=A&menuNo=200755&pYear=2025"
+  },
+  "2025-08-28": {
+   "date": "2025-08-28",
+   "flags": [],
+   "src": "https://www.bok.or.kr/portal/singl/crncyPolicyDrcMtg/listYear.do?mtgSe=A&menuNo=200755&pYear=2025"
+  },
+  "2025-10-23": {
+   "date": "2025-10-23",
+   "flags": [],
+   "src": "https://www.bok.or.kr/portal/singl/crncyPolicyDrcMtg/listYear.do?mtgSe=A&menuNo=200755&pYear=2025"
+  },
+  "2025-11-27": {
+   "date": "2025-11-27",
+   "flags": [],
+   "src": "https://www.bok.or.kr/portal/singl/crncyPolicyDrcMtg/listYear.do?mtgSe=A&menuNo=200755&pYear=2025"
+  },
+  "2026-01-15": {
+   "date": "2026-01-15",
+   "flags": [],
+   "src": "https://www.bok.or.kr/portal/singl/crncyPolicyDrcMtg/listYear.do?mtgSe=A&menuNo=200755&pYear=2026"
+  },
+  "2026-02-26": {
+   "date": "2026-02-26",
+   "flags": [],
+   "src": "https://www.bok.or.kr/portal/singl/crncyPolicyDrcMtg/listYear.do?mtgSe=A&menuNo=200755&pYear=2026"
+  },
+  "2026-04-10": {
+   "date": "2026-04-10",
+   "flags": [],
+   "src": "https://www.bok.or.kr/portal/singl/crncyPolicyDrcMtg/listYear.do?mtgSe=A&menuNo=200755&pYear=2026"
+  },
+  "2026-05-28": {
+   "date": "2026-05-28",
+   "flags": [],
+   "src": "https://www.bok.or.kr/portal/singl/crncyPolicyDrcMtg/listYear.do?mtgSe=A&menuNo=200755&pYear=2026"
+  },
+  "2026-07-16": {
+   "date": "2026-07-16",
+   "flags": [],
+   "src": "https://www.bok.or.kr/portal/singl/crncyPolicyDrcMtg/listYear.do?mtgSe=A&menuNo=200755&pYear=2026"
+  },
+  "2026-08-27": {
+   "date": "2026-08-27",
+   "flags": [],
+   "src": "https://www.bok.or.kr/portal/singl/crncyPolicyDrcMtg/listYear.do?mtgSe=A&menuNo=200755&pYear=2026"
+  },
+  "2026-10-22": {
+   "date": "2026-10-22",
+   "flags": [],
+   "src": "https://www.bok.or.kr/portal/singl/crncyPolicyDrcMtg/listYear.do?mtgSe=A&menuNo=200755&pYear=2026"
+  },
+  "2026-11-26": {
+   "date": "2026-11-26",
+   "flags": [],
+   "src": "https://www.bok.or.kr/portal/singl/crncyPolicyDrcMtg/listYear.do?mtgSe=A&menuNo=200755&pYear=2026"
+  }
+ },
+ "BOT": {
+  "2021-02-03": {
+   "date": "2021-02-03",
+   "flags": [],
+   "src": "https://www.bot.or.th/en/our-roles/monetary-policy/mpc-meeting.html"
+  },
+  "2021-03-24": {
+   "date": "2021-03-24",
+   "flags": [],
+   "src": "https://www.bot.or.th/en/our-roles/monetary-policy/mpc-meeting.html"
+  },
+  "2021-05-05": {
+   "date": "2021-05-05",
+   "flags": [],
+   "src": "https://www.bot.or.th/en/our-roles/monetary-policy/mpc-meeting.html"
+  },
+  "2021-06-23": {
+   "date": "2021-06-23",
+   "flags": [],
+   "src": "https://www.bot.or.th/en/our-roles/monetary-policy/mpc-meeting.html"
+  },
+  "2021-08-04": {
+   "date": "2021-08-04",
+   "flags": [],
+   "src": "https://www.bot.or.th/en/our-roles/monetary-policy/mpc-meeting.html"
+  },
+  "2021-09-29": {
+   "date": "2021-09-29",
+   "flags": [],
+   "src": "https://www.bot.or.th/en/our-roles/monetary-policy/mpc-meeting.html"
+  },
+  "2021-11-10": {
+   "date": "2021-11-10",
+   "flags": [],
+   "src": "https://www.bot.or.th/en/our-roles/monetary-policy/mpc-meeting.html"
+  },
+  "2021-12-22": {
+   "date": "2021-12-22",
+   "flags": [],
+   "src": "https://www.bot.or.th/en/our-roles/monetary-policy/mpc-meeting.html"
+  },
+  "2022-02-09": {
+   "date": "2022-02-09",
+   "flags": [],
+   "src": "https://www.bot.or.th/en/our-roles/monetary-policy/mpc-meeting.html"
+  },
+  "2022-03-30": {
+   "date": "2022-03-30",
+   "flags": [],
+   "src": "https://www.bot.or.th/en/our-roles/monetary-policy/mpc-meeting.html"
+  },
+  "2022-06-08": {
+   "date": "2022-06-08",
+   "flags": [],
+   "src": "https://www.bot.or.th/en/our-roles/monetary-policy/mpc-meeting.html"
+  },
+  "2022-08-10": {
+   "date": "2022-08-10",
+   "flags": [],
+   "src": "https://www.bot.or.th/en/our-roles/monetary-policy/mpc-meeting.html"
+  },
+  "2022-09-28": {
+   "date": "2022-09-28",
+   "flags": [],
+   "src": "https://www.bot.or.th/en/our-roles/monetary-policy/mpc-meeting.html"
+  },
+  "2022-11-30": {
+   "date": "2022-11-30",
+   "flags": [],
+   "src": "https://www.bot.or.th/en/our-roles/monetary-policy/mpc-meeting.html"
+  },
+  "2023-01-25": {
+   "date": "2023-01-25",
+   "flags": [],
+   "src": "https://www.bot.or.th/en/our-roles/monetary-policy/mpc-meeting.html"
+  },
+  "2023-03-29": {
+   "date": "2023-03-29",
+   "flags": [],
+   "src": "https://www.bot.or.th/en/our-roles/monetary-policy/mpc-meeting.html"
+  },
+  "2023-05-31": {
+   "date": "2023-05-31",
+   "flags": [],
+   "src": "https://www.bot.or.th/en/our-roles/monetary-policy/mpc-meeting.html"
+  },
+  "2023-08-02": {
+   "date": "2023-08-02",
+   "flags": [],
+   "src": "https://www.bot.or.th/en/our-roles/monetary-policy/mpc-meeting.html"
+  },
+  "2023-09-27": {
+   "date": "2023-09-27",
+   "flags": [],
+   "src": "https://www.bot.or.th/en/our-roles/monetary-policy/mpc-meeting.html"
+  },
+  "2023-11-29": {
+   "date": "2023-11-29",
+   "flags": [],
+   "src": "https://www.bot.or.th/en/our-roles/monetary-policy/mpc-meeting.html"
+  },
+  "2024-02-07": {
+   "date": "2024-02-07",
+   "flags": [],
+   "src": "https://www.bot.or.th/en/our-roles/monetary-policy/mpc-meeting.html"
+  },
+  "2024-04-10": {
+   "date": "2024-04-10",
+   "flags": [],
+   "src": "https://www.bot.or.th/en/our-roles/monetary-policy/mpc-meeting.html"
+  },
+  "2024-06-12": {
+   "date": "2024-06-12",
+   "flags": [],
+   "src": "https://www.bot.or.th/en/our-roles/monetary-policy/mpc-meeting.html"
+  },
+  "2024-08-21": {
+   "date": "2024-08-21",
+   "flags": [],
+   "src": "https://www.bot.or.th/en/our-roles/monetary-policy/mpc-meeting.html"
+  },
+  "2024-10-16": {
+   "date": "2024-10-16",
+   "flags": [],
+   "src": "https://www.bot.or.th/en/our-roles/monetary-policy/mpc-meeting.html"
+  },
+  "2024-12-18": {
+   "date": "2024-12-18",
+   "flags": [],
+   "src": "https://www.bot.or.th/en/our-roles/monetary-policy/mpc-meeting.html"
+  },
+  "2025-02-26": {
+   "date": "2025-02-26",
+   "flags": [],
+   "src": "https://www.bot.or.th/en/our-roles/monetary-policy/mpc-meeting.html"
+  },
+  "2025-04-30": {
+   "date": "2025-04-30",
+   "flags": [],
+   "src": "https://www.bot.or.th/en/our-roles/monetary-policy/mpc-meeting.html"
+  },
+  "2025-06-25": {
+   "date": "2025-06-25",
+   "flags": [],
+   "src": "https://www.bot.or.th/en/our-roles/monetary-policy/mpc-meeting.html"
+  },
+  "2025-08-13": {
+   "date": "2025-08-13",
+   "flags": [],
+   "src": "https://www.bot.or.th/en/our-roles/monetary-policy/mpc-meeting.html"
+  },
+  "2025-10-08": {
+   "date": "2025-10-08",
+   "flags": [],
+   "src": "https://www.bot.or.th/en/our-roles/monetary-policy/mpc-meeting.html"
+  },
+  "2025-12-17": {
+   "date": "2025-12-17",
+   "flags": [],
+   "src": "https://www.bot.or.th/en/our-roles/monetary-policy/mpc-meeting.html"
+  },
+  "2026-02-25": {
+   "date": "2026-02-25",
+   "flags": [],
+   "src": "https://www.bot.or.th/en/our-roles/monetary-policy/mpc-meeting.html"
+  },
+  "2026-04-29": {
+   "date": "2026-04-29",
+   "flags": [],
+   "src": "https://www.bot.or.th/en/our-roles/monetary-policy/mpc-meeting.html"
+  },
+  "2026-06-24": {
+   "date": "2026-06-24",
+   "flags": [],
+   "src": "https://www.bot.or.th/en/our-roles/monetary-policy/mpc-meeting.html"
+  },
+  "2026-08-26": {
+   "date": "2026-08-26",
+   "flags": [],
+   "src": "https://www.bot.or.th/en/our-roles/monetary-policy/mpc-meeting.html"
+  },
+  "2026-10-28": {
+   "date": "2026-10-28",
+   "flags": [],
+   "src": "https://www.bot.or.th/en/our-roles/monetary-policy/mpc-meeting.html"
+  },
+  "2026-12-23": {
+   "date": "2026-12-23",
+   "flags": [],
+   "src": "https://www.bot.or.th/en/our-roles/monetary-policy/mpc-meeting.html"
+  },
+  "2027-03-03": {
+   "date": "2027-03-03",
+   "flags": [],
+   "src": "https://www.bot.or.th/en/our-roles/monetary-policy/mpc-meeting.html"
+  },
+  "2027-04-28": {
+   "date": "2027-04-28",
+   "flags": [],
+   "src": "https://www.bot.or.th/en/our-roles/monetary-policy/mpc-meeting.html"
+  },
+  "2027-06-23": {
+   "date": "2027-06-23",
+   "flags": [],
+   "src": "https://www.bot.or.th/en/our-roles/monetary-policy/mpc-meeting.html"
+  },
+  "2027-08-25": {
+   "date": "2027-08-25",
+   "flags": [],
+   "src": "https://www.bot.or.th/en/our-roles/monetary-policy/mpc-meeting.html"
+  },
+  "2027-10-27": {
+   "date": "2027-10-27",
+   "flags": [],
+   "src": "https://www.bot.or.th/en/our-roles/monetary-policy/mpc-meeting.html"
+  },
+  "2027-12-22": {
+   "date": "2027-12-22",
+   "flags": [],
+   "src": "https://www.bot.or.th/en/our-roles/monetary-policy/mpc-meeting.html"
+  }
+ },
+ "CBC": {
+  "2025-03-20": {
+   "date": "2025-03-20",
+   "decision_text": "keep the discount rate, the rate on refinancing of secured loans, and the rate on temporary accommodations unchanged at 2%, 2.375%, and 4.25%, respectively",
+   "flags": [],
+   "src": "https://www.cbc.gov.tw/en/cp-448-181205-ebbaf-2.html"
+  },
+  "2025-06-19": {
+   "date": "2025-06-19",
+   "decision_text": "keep the discount rate, the rate on refinancing of secured loans, and the rate on temporary accommodations unchanged at 2%, 2.375%, and 4.25%, respectively",
+   "flags": [],
+   "src": "https://www.cbc.gov.tw/en/cp-448-182662-b5738-2.html"
+  },
+  "2025-09-18": {
+   "date": "2025-09-18",
+   "decision_text": "keep the discount rate, the rate on refinancing of secured loans, and the rate on temporary accommodations unchanged at 2%, 2.375%, and 4.25%, respectively",
+   "flags": [],
+   "src": "https://www.cbc.gov.tw/en/cp-448-184103-86b4d-2.html"
+  },
+  "2025-12-18": {
+   "date": "2025-12-18",
+   "decision_text": "keep the discount rate, the rate on refinancing of secured loans, and the rate on temporary accommodations unchanged at 2%, 2.375%, and 4.25%, respectively",
+   "flags": [],
+   "src": "https://www.cbc.gov.tw/en/cp-448-189518-553d0-2.html"
+  },
+  "2026-03-19": {
+   "date": "2026-03-19",
+   "decision_text": "keep the discount rate, the rate on refinancing of secured loans, and the rate on temporary accommodations unchanged at 2%, 2.375%, and 4.25%, respectively",
+   "flags": [],
+   "src": "https://www.cbc.gov.tw/en/cp-448-190973-c2e5d-2.html"
+  },
+  "2026-06-18": {
+   "date": "2026-06-18",
+   "decision_text": "keep the policy rates unchanged At the meeting today, the Board considered the totality of information on the economic and financial conditions at home and abroad. With the domestic inflation outlook projected to remain moderate and the domestic economy expected to post solid growth, the Bank, taking a prudent approach to the uncertainty surrounding the global economic and financial outlook and the potential impact of the Middle East conflict on domestic prices and the economy, judged that a rate hold would help sustain sound economic and financial development on the whole. The Board decided to keep the discount rate, the rate on refinancing of secured loans, and the rate on temporary accommodations unchanged at 2%, 2.375%, and 4.25%, respectively",
+   "flags": [],
+   "src": "https://www.cbc.gov.tw/en/cp-448-192435-024f3-2.html"
+  },
+  "2026-09-17": {
+   "date": "2026-09-17",
+   "decision_text": "keep the policy rates unchanged At the meeting today, the Board considered the totality of information on the economic and financial conditions at home and abroad. Domestic inflation was expected to remain contained this year and would likely ease to below 2% next year, and the domestic economy was projected to expand at a solid pace. Against this background, and taking a prudent approach to the uncertainty surrounding the global economic and financial outlook and the potential impact of the Middle East conflict on domestic prices and the economy, the Board judged that a rate hold would help sustain sound economic and financial development on the whole. The Board decided to keep the discount rate, the rate on refinancing of secured loans, and the rate on temporary accommodations unchanged at 2%, 2.375%, and 4.25%, respectively",
+   "flags": [],
+   "src": "https://www.cbc.gov.tw/en/cp-448-192883-c5fa1-2.html"
+  },
+  "2026-12-17": {
+   "date": "2026-12-17",
+   "decision_text": "raise the discount rate, the rate on refinancing of secured loans, and the rate on temporary accommodations by 0.125 percentage points from 2%, 2.375%, and 4.25% to 2.125%, 2.5%, and 4.375%, respectively, effective December 18, 2026",
+   "flags": [],
+   "src": "https://www.cbc.gov.tw/en/cp-448-197377-c4caa-2.html"
+  },
+  "2027-03-18": {
+   "date": "2027-03-18",
+   "flags": [
+    "Provisional"
+   ],
+   "src": "https://www.cbc.gov.tw/en/cp-448-197356-7c510-2.html"
+  },
+  "2027-06-17": {
+   "date": "2027-06-17",
+   "flags": [
+    "Provisional"
+   ],
+   "src": "https://www.cbc.gov.tw/en/cp-448-197356-7c510-2.html"
+  },
+  "2027-09-23": {
+   "date": "2027-09-23",
+   "flags": [
+    "Provisional"
+   ],
+   "src": "https://www.cbc.gov.tw/en/cp-448-197356-7c510-2.html"
+  },
+  "2027-12-16": {
+   "date": "2027-12-16",
+   "flags": [
+    "Provisional"
+   ],
+   "src": "https://www.cbc.gov.tw/en/cp-448-197356-7c510-2.html"
+  }
+ },
+ "ECB": {
+  "2025-01-30": {
+   "date": "2025-01-30",
+   "flags": [
+    "Press conference"
+   ],
+   "src": "https://www.ecb.europa.eu/press/govcdec/mopo/2025/html/index_include.en.html"
+  },
+  "2025-03-06": {
+   "date": "2025-03-06",
+   "flags": [
+    "Press conference"
+   ],
+   "src": "https://www.ecb.europa.eu/press/govcdec/mopo/2025/html/index_include.en.html"
+  },
+  "2025-04-17": {
+   "date": "2025-04-17",
+   "flags": [
+    "Press conference"
+   ],
+   "src": "https://www.ecb.europa.eu/press/govcdec/mopo/2025/html/index_include.en.html"
+  },
+  "2025-06-05": {
+   "date": "2025-06-05",
+   "flags": [
+    "Press conference"
+   ],
+   "src": "https://www.ecb.europa.eu/press/govcdec/mopo/2025/html/index_include.en.html"
+  },
+  "2025-07-24": {
+   "date": "2025-07-24",
+   "flags": [
+    "Press conference"
+   ],
+   "src": "https://www.ecb.europa.eu/press/govcdec/mopo/2025/html/index_include.en.html"
+  },
+  "2025-09-11": {
+   "date": "2025-09-11",
+   "flags": [
+    "Press conference"
+   ],
+   "src": "https://www.ecb.europa.eu/press/govcdec/mopo/2025/html/index_include.en.html"
+  },
+  "2025-10-30": {
+   "date": "2025-10-30",
+   "flags": [
+    "Press conference"
+   ],
+   "src": "https://www.ecb.europa.eu/press/govcdec/mopo/2025/html/index_include.en.html"
+  },
+  "2025-12-18": {
+   "date": "2025-12-18",
+   "flags": [
+    "Press conference"
+   ],
+   "src": "https://www.ecb.europa.eu/press/govcdec/mopo/2025/html/index_include.en.html"
+  },
+  "2026-02-05": {
+   "date": "2026-02-05",
+   "flags": [
+    "Press conference"
+   ],
+   "src": "https://www.ecb.europa.eu/press/govcdec/mopo/2026/html/index_include.en.html"
+  },
+  "2026-03-19": {
+   "date": "2026-03-19",
+   "flags": [
+    "Press conference"
+   ],
+   "src": "https://www.ecb.europa.eu/press/govcdec/mopo/2026/html/index_include.en.html"
+  },
+  "2026-04-30": {
+   "date": "2026-04-30",
+   "flags": [
+    "Press conference"
+   ],
+   "src": "https://www.ecb.europa.eu/press/govcdec/mopo/2026/html/index_include.en.html"
+  },
+  "2026-06-11": {
+   "date": "2026-06-11",
+   "flags": [
+    "Press conference"
+   ],
+   "src": "https://www.ecb.europa.eu/press/govcdec/mopo/2026/html/index_include.en.html"
+  },
+  "2026-07-23": {
+   "date": "2026-07-23",
+   "flags": [
+    "Press conference"
+   ],
+   "src": "https://www.ecb.europa.eu/press/govcdec/mopo/2026/html/index_include.en.html"
+  },
+  "2026-09-10": {
+   "date": "2026-09-10",
+   "flags": [
+    "Press conference"
+   ],
+   "src": "https://www.ecb.europa.eu/press/govcdec/mopo/2026/html/index_include.en.html"
+  },
+  "2026-10-29": {
+   "date": "2026-10-29",
+   "flags": [
+    "Press conference"
+   ],
+   "src": "https://www.ecb.europa.eu/press/govcdec/mopo/2026/html/index_include.en.html"
+  },
+  "2026-12-17": {
+   "date": "2026-12-17",
+   "flags": [
+    "Press conference"
+   ],
+   "src": "https://www.ecb.europa.eu/press/govcdec/mopo/2026/html/index_include.en.html"
+  },
+  "2027-02-04": {
+   "date": "2027-02-04",
+   "flags": [
+    "Press conference"
+   ],
+   "src": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
+  },
+  "2027-03-18": {
+   "date": "2027-03-18",
+   "flags": [
+    "Press conference"
+   ],
+   "src": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
+  },
+  "2027-04-29": {
+   "date": "2027-04-29",
+   "flags": [
+    "Press conference"
+   ],
+   "src": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
+  },
+  "2027-06-10": {
+   "date": "2027-06-10",
+   "flags": [
+    "Press conference"
+   ],
+   "src": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
+  },
+  "2027-07-22": {
+   "date": "2027-07-22",
+   "flags": [
+    "Press conference"
+   ],
+   "src": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
+  },
+  "2027-09-09": {
+   "date": "2027-09-09",
+   "flags": [
+    "Press conference"
+   ],
+   "src": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
+  },
+  "2027-10-28": {
+   "date": "2027-10-28",
+   "flags": [
+    "Press conference"
+   ],
+   "src": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
+  },
+  "2027-12-16": {
+   "date": "2027-12-16",
+   "flags": [
+    "Press conference"
+   ],
+   "src": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
+  },
+  "2028-02-03": {
+   "date": "2028-02-03",
+   "flags": [
+    "Press conference"
+   ],
+   "src": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
+  },
+  "2028-03-23": {
+   "date": "2028-03-23",
+   "flags": [
+    "Press conference"
+   ],
+   "src": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
+  },
+  "2028-05-04": {
+   "date": "2028-05-04",
+   "flags": [
+    "Press conference"
+   ],
+   "src": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
+  },
+  "2028-06-08": {
+   "date": "2028-06-08",
+   "flags": [
+    "Press conference"
+   ],
+   "src": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
+  },
+  "2028-07-20": {
+   "date": "2028-07-20",
+   "flags": [
+    "Press conference"
+   ],
+   "src": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
+  },
+  "2028-09-07": {
+   "date": "2028-09-07",
+   "flags": [
+    "Press conference"
+   ],
+   "src": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
+  },
+  "2028-10-12": {
+   "date": "2028-10-12",
+   "flags": [
+    "Press conference"
+   ],
+   "src": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
+  },
+  "2028-12-07": {
+   "date": "2028-12-07",
+   "flags": [
+    "Press conference"
+   ],
+   "src": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
+  }
+ },
+ "FED": {
+  "2021-01-27": {
+   "date": "2021-01-27",
+   "days": "26-27",
+   "flags": [
+    "Press conference"
+   ],
+   "src": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  },
+  "2021-03-17": {
+   "date": "2021-03-17",
+   "days": "16-17",
+   "flags": [
+    "Press conference",
+    "SEP"
+   ],
+   "src": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  },
+  "2021-04-28": {
+   "date": "2021-04-28",
+   "days": "27-28",
+   "flags": [
+    "Press conference"
+   ],
+   "src": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  },
+  "2021-06-16": {
+   "date": "2021-06-16",
+   "days": "15-16",
+   "flags": [
+    "Press conference",
+    "SEP"
+   ],
+   "src": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  },
+  "2021-07-28": {
+   "date": "2021-07-28",
+   "days": "27-28",
+   "flags": [
+    "Press conference"
+   ],
+   "src": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  },
+  "2021-09-22": {
+   "date": "2021-09-22",
+   "days": "21-22",
+   "flags": [
+    "Press conference",
+    "SEP"
+   ],
+   "src": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  },
+  "2021-11-03": {
+   "date": "2021-11-03",
+   "days": "2-3",
+   "flags": [
+    "Press conference"
+   ],
+   "src": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  },
+  "2021-12-15": {
+   "date": "2021-12-15",
+   "days": "14-15",
+   "flags": [
+    "Press conference",
+    "SEP"
+   ],
+   "src": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  },
+  "2022-01-26": {
+   "date": "2022-01-26",
+   "days": "25-26",
+   "flags": [
+    "Press conference"
+   ],
+   "src": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  },
+  "2022-03-16": {
+   "date": "2022-03-16",
+   "days": "15-16",
+   "flags": [
+    "Press conference",
+    "SEP"
+   ],
+   "src": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  },
+  "2022-05-04": {
+   "date": "2022-05-04",
+   "days": "3-4",
+   "flags": [
+    "Press conference"
+   ],
+   "src": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  },
+  "2022-06-15": {
+   "date": "2022-06-15",
+   "days": "14-15",
+   "flags": [
+    "Press conference",
+    "SEP"
+   ],
+   "src": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  },
+  "2022-07-27": {
+   "date": "2022-07-27",
+   "days": "26-27",
+   "flags": [
+    "Press conference"
+   ],
+   "src": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  },
+  "2022-09-21": {
+   "date": "2022-09-21",
+   "days": "20-21",
+   "flags": [
+    "Press conference",
+    "SEP"
+   ],
+   "src": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  },
+  "2022-11-02": {
+   "date": "2022-11-02",
+   "days": "1-2",
+   "flags": [
+    "Press conference"
+   ],
+   "src": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  },
+  "2022-12-14": {
+   "date": "2022-12-14",
+   "days": "13-14",
+   "flags": [
+    "Press conference",
+    "SEP"
+   ],
+   "src": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  },
+  "2023-03-22": {
+   "date": "2023-03-22",
+   "days": "21-22",
+   "flags": [
+    "Press conference",
+    "SEP"
+   ],
+   "src": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  },
+  "2023-05-03": {
+   "date": "2023-05-03",
+   "days": "2-3",
+   "flags": [
+    "Press conference"
+   ],
+   "src": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  },
+  "2023-06-14": {
+   "date": "2023-06-14",
+   "days": "13-14",
+   "flags": [
+    "Press conference",
+    "SEP"
+   ],
+   "src": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  },
+  "2023-07-26": {
+   "date": "2023-07-26",
+   "days": "25-26",
+   "flags": [
+    "Press conference"
+   ],
+   "src": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  },
+  "2023-09-20": {
+   "date": "2023-09-20",
+   "days": "19-20",
+   "flags": [
+    "Press conference",
+    "SEP"
+   ],
+   "src": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  },
+  "2023-12-13": {
+   "date": "2023-12-13",
+   "days": "12-13",
+   "flags": [
+    "Press conference",
+    "SEP"
+   ],
+   "src": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  },
+  "2024-01-31": {
+   "date": "2024-01-31",
+   "days": "30-31",
+   "flags": [
+    "Press conference"
+   ],
+   "src": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  },
+  "2024-03-20": {
+   "date": "2024-03-20",
+   "days": "19-20",
+   "flags": [
+    "Press conference",
+    "SEP"
+   ],
+   "src": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  },
+  "2024-06-12": {
+   "date": "2024-06-12",
+   "days": "11-12",
+   "flags": [
+    "Press conference",
+    "SEP"
+   ],
+   "src": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  },
+  "2024-07-31": {
+   "date": "2024-07-31",
+   "days": "30-31",
+   "flags": [
+    "Press conference"
+   ],
+   "src": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  },
+  "2024-09-18": {
+   "date": "2024-09-18",
+   "days": "17-18",
+   "flags": [
+    "Press conference",
+    "SEP"
+   ],
+   "src": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  },
+  "2024-11-07": {
+   "date": "2024-11-07",
+   "days": "6-7",
+   "flags": [
+    "Press conference"
+   ],
+   "src": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  },
+  "2024-12-18": {
+   "date": "2024-12-18",
+   "days": "17-18",
+   "flags": [
+    "Press conference",
+    "SEP"
+   ],
+   "src": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  },
+  "2025-01-29": {
+   "date": "2025-01-29",
+   "days": "28-29",
+   "flags": [
+    "Press conference"
+   ],
+   "src": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  },
+  "2025-03-19": {
+   "date": "2025-03-19",
+   "days": "18-19",
+   "flags": [
+    "Press conference",
+    "SEP"
+   ],
+   "src": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  },
+  "2025-05-07": {
+   "date": "2025-05-07",
+   "days": "6-7",
+   "flags": [
+    "Press conference"
+   ],
+   "src": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  },
+  "2025-06-18": {
+   "date": "2025-06-18",
+   "days": "17-18",
+   "flags": [
+    "Press conference",
+    "SEP"
+   ],
+   "src": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  },
+  "2025-07-30": {
+   "date": "2025-07-30",
+   "days": "29-30",
+   "flags": [
+    "Press conference"
+   ],
+   "src": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  },
+  "2025-09-17": {
+   "date": "2025-09-17",
+   "days": "16-17",
+   "flags": [
+    "Press conference",
+    "SEP"
+   ],
+   "src": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  },
+  "2025-10-29": {
+   "date": "2025-10-29",
+   "days": "28-29",
+   "flags": [
+    "Press conference"
+   ],
+   "src": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  },
+  "2025-12-10": {
+   "date": "2025-12-10",
+   "days": "9-10",
+   "flags": [
+    "Press conference",
+    "SEP"
+   ],
+   "src": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  },
+  "2026-01-28": {
+   "date": "2026-01-28",
+   "days": "27-28",
+   "flags": [
+    "Press conference"
+   ],
+   "src": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  },
+  "2026-03-18": {
+   "date": "2026-03-18",
+   "days": "17-18",
+   "flags": [
+    "Press conference",
+    "SEP"
+   ],
+   "src": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  },
+  "2026-04-29": {
+   "date": "2026-04-29",
+   "days": "28-29",
+   "flags": [
+    "Press conference"
+   ],
+   "src": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  },
+  "2026-06-17": {
+   "date": "2026-06-17",
+   "days": "16-17",
+   "flags": [
+    "Press conference",
+    "SEP"
+   ],
+   "src": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  },
+  "2026-07-29": {
+   "date": "2026-07-29",
+   "days": "28-29",
+   "flags": [
+    "Press conference"
+   ],
+   "src": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  },
+  "2026-09-16": {
+   "date": "2026-09-16",
+   "days": "15-16",
+   "flags": [
+    "Press conference",
+    "SEP"
+   ],
+   "src": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  },
+  "2026-10-28": {
+   "date": "2026-10-28",
+   "days": "27-28",
+   "flags": [
+    "Press conference"
+   ],
+   "src": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  },
+  "2026-12-09": {
+   "date": "2026-12-09",
+   "days": "8-9",
+   "flags": [
+    "Press conference",
+    "SEP"
+   ],
+   "src": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  },
+  "2027-01-27": {
+   "date": "2027-01-27",
+   "days": "26-27",
+   "flags": [
+    "Press conference"
+   ],
+   "src": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  },
+  "2027-03-17": {
+   "date": "2027-03-17",
+   "days": "16-17",
+   "flags": [
+    "Press conference",
+    "SEP"
+   ],
+   "src": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  },
+  "2027-04-28": {
+   "date": "2027-04-28",
+   "days": "27-28",
+   "flags": [
+    "Press conference"
+   ],
+   "src": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  },
+  "2027-06-09": {
+   "date": "2027-06-09",
+   "days": "8-9",
+   "flags": [
+    "Press conference",
+    "SEP"
+   ],
+   "src": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  },
+  "2027-07-28": {
+   "date": "2027-07-28",
+   "days": "27-28",
+   "flags": [
+    "Press conference"
+   ],
+   "src": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  },
+  "2027-09-15": {
+   "date": "2027-09-15",
+   "days": "14-15",
+   "flags": [
+    "Press conference",
+    "SEP"
+   ],
+   "src": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  },
+  "2027-11-17": {
+   "date": "2027-11-17",
+   "days": "16-17",
+   "flags": [
+    "Press conference",
+    "SEP"
+   ],
+   "src": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  }
+ },
+ "MAS": {
+  "2025-01-24": {
+   "date": "2025-01-24",
+   "flags": [
+    "MPS"
+   ],
+   "src": "https://www.mas.gov.sg/monetary-policy/past-monetary-policy-decisions"
+  },
+  "2025-04-14": {
+   "date": "2025-04-14",
+   "flags": [
+    "MPS"
+   ],
+   "src": "https://www.mas.gov.sg/monetary-policy/past-monetary-policy-decisions"
+  },
+  "2025-07-30": {
+   "date": "2025-07-30",
+   "flags": [
+    "MPS"
+   ],
+   "src": "https://www.mas.gov.sg/monetary-policy/past-monetary-policy-decisions"
+  },
+  "2025-10-14": {
+   "date": "2025-10-14",
+   "flags": [
+    "MPS"
+   ],
+   "src": "https://www.mas.gov.sg/monetary-policy/past-monetary-policy-decisions"
+  },
+  "2026-01-29": {
+   "date": "2026-01-29",
+   "flags": [
+    "MPS"
+   ],
+   "src": "https://www.mas.gov.sg/monetary-policy/past-monetary-policy-decisions"
+  },
+  "2026-04-14": {
+   "date": "2026-04-14",
+   "flags": [
+    "MPS"
+   ],
+   "src": "https://www.mas.gov.sg/monetary-policy/past-monetary-policy-decisions"
+  },
+  "2026-07-27": {
+   "date": "2026-07-27",
+   "flags": [
+    "MPS"
+   ],
+   "src": "https://www.mas.gov.sg/monetary-policy/past-monetary-policy-decisions"
+  },
+  "2026-10-14": {
+   "date": "2026-10-14",
+   "flags": [
+    "MPS"
+   ],
+   "src": "https://www.mas.gov.sg/monetary-policy/past-monetary-policy-decisions"
+  }
+ }
+}
