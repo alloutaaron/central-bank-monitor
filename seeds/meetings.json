@@ -105,6 +105,36 @@
    "date": "2026-11-05",
    "src": "https://www.bnm.gov.my/-/monetary-policy-statement-06112025",
    "verified": "2026-10-22"
+  },
+  {
+   "date": "2027-01-21",
+   "src": "https://www.bnm.gov.my/-/monetary-policy-statement-05112026",
+   "verified": "2026-12-22"
+  },
+  {
+   "date": "2027-03-04",
+   "src": "https://www.bnm.gov.my/-/monetary-policy-statement-05112026",
+   "verified": "2026-12-22"
+  },
+  {
+   "date": "2027-05-06",
+   "src": "https://www.bnm.gov.my/-/monetary-policy-statement-05112026",
+   "verified": "2026-12-22"
+  },
+  {
+   "date": "2027-07-08",
+   "src": "https://www.bnm.gov.my/-/monetary-policy-statement-05112026",
+   "verified": "2026-12-22"
+  },
+  {
+   "date": "2027-09-09",
+   "src": "https://www.bnm.gov.my/-/monetary-policy-statement-05112026",
+   "verified": "2026-12-22"
+  },
+  {
+   "date": "2027-11-04",
+   "src": "https://www.bnm.gov.my/-/monetary-policy-statement-05112026",
+   "verified": "2026-12-22"
   }
  ],
  "BI": [
@@ -305,6 +335,58 @@
    "date": "2025-12-18",
    "src": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2025/december-2025",
    "verified": "2026-10-22"
+  },
+  {
+   "date": "2026-02-05",
+   "flags": [
+    "MPR"
+   ],
+   "src": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/february-2026",
+   "verified": "2026-12-22"
+  },
+  {
+   "date": "2026-03-19",
+   "src": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/march-2026",
+   "verified": "2026-12-22"
+  },
+  {
+   "date": "2026-04-30",
+   "flags": [
+    "MPR"
+   ],
+   "src": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/april-2026",
+   "verified": "2026-12-22"
+  },
+  {
+   "date": "2026-06-18",
+   "src": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/june-2026",
+   "verified": "2026-12-22"
+  },
+  {
+   "date": "2026-07-30",
+   "flags": [
+    "MPR"
+   ],
+   "src": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/july-2026",
+   "verified": "2026-12-22"
+  },
+  {
+   "date": "2026-09-17",
+   "src": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/september-2026",
+   "verified": "2026-12-22"
+  },
+  {
+   "date": "2026-11-05",
+   "flags": [
+    "MPR"
+   ],
+   "src": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/november-2026",
+   "verified": "2026-12-22"
+  },
+  {
+   "date": "2026-12-17",
+   "src": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+   "verified": "2026-12-22"
   }
  ],
  "BSP": [
@@ -343,6 +425,12 @@
    "date": "2026-02-19",
    "src": "https://www.bsp.gov.ph/Pages/PriceStability/ScheduleOfMeetingsOfTheAdvisoryCommitteeAndMonetaryBoardOnMonetaryPolicy.aspx",
    "verified": "2026-10-22"
+  },
+  {
+   "date": "2026-03-26",
+   "note": "Off-cycle meeting",
+   "src": "https://www.bsp.gov.ph/SitePages/PriceStability/MonetaryPolicyDecision.aspx",
+   "verified": "2026-12-22"
   },
   {
    "date": "2026-04-23",
@@ -616,6 +704,45 @@
    ],
    "src": "https://www.rbnz.govt.nz/",
    "verified": "2026-10-22"
+  },
+  {
+   "date": "2027-05-05",
+   "src": "https://www.rbnz.govt.nz/news-and-events/how-we-release-information/ocr-decision-dates-and-financial-stability-report-dates-to-feb-2028",
+   "verified": "2026-12-22"
+  },
+  {
+   "date": "2027-06-16",
+   "flags": [
+    "MPS"
+   ],
+   "src": "https://www.rbnz.govt.nz/news-and-events/how-we-release-information/ocr-decision-dates-and-financial-stability-report-dates-to-feb-2028",
+   "verified": "2026-12-22"
+  },
+  {
+   "date": "2027-08-04",
+   "src": "https://www.rbnz.govt.nz/news-and-events/how-we-release-information/ocr-decision-dates-and-financial-stability-report-dates-to-feb-2028",
+   "verified": "2026-12-22"
+  },
+  {
+   "date": "2027-09-15",
+   "flags": [
+    "MPS"
+   ],
+   "src": "https://www.rbnz.govt.nz/news-and-events/how-we-release-information/ocr-decision-dates-and-financial-stability-report-dates-to-feb-2028",
+   "verified": "2026-12-22"
+  },
+  {
+   "date": "2027-10-27",
+   "src": "https://www.rbnz.govt.nz/news-and-events/how-we-release-information/ocr-decision-dates-and-financial-stability-report-dates-to-feb-2028",
+   "verified": "2026-12-22"
+  },
+  {
+   "date": "2027-12-08",
+   "flags": [
+    "MPS"
+   ],
+   "src": "https://www.rbnz.govt.nz/news-and-events/how-we-release-information/ocr-decision-dates-and-financial-stability-report-dates-to-feb-2028",
+   "verified": "2026-12-22"
   }
  ],
  "MAS": [
@@ -631,8 +758,10 @@
   }
  ],
  "_tbc": {
-  "CBC": "Dec · date TBC",
   "HKMA": "Follows Fed",
-  "MAS": "By 29 Jan 2027"
+  "MAS": "By 29 Jan 2027",
+  "BOK": "2027 dates TBC",
+  "BI": "2027 dates TBC",
+  "BSP": "2027 dates TBC"
  }
 }

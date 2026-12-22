@@ -8,9 +8,12 @@ from __future__ import annotations
 import datetime as dt
 import re
 
-from .common import ROOT, fetch, html_to_text, month_num, read_json, LOG, FetchError
+from .common import ROOT, fetch, html_to_text, month_num, read_json, today_sgt, write_json, LOG, FetchError
 
 SEEDS = ROOT / "seeds" / "meetings.json"
+# Meetings already held, as last listed on the official page. Banks drop a year's
+# dates from that page once it is over (the BoE did on 2026-12-18).
+ARCHIVE = ROOT / "data" / "schedule_archive.json"
 MON = r"(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\.?"
 
 
@@ -25,9 +28,9 @@ def fed() -> list[dict]:
     for ym in re.finditer(r"(\d{4}) FOMC Meetings(.*?)(?=\d{4} FOMC Meetings|$)", t, re.S):
         year, body = ym.group(1), ym.group(2)
         for m in re.finditer(r"\n\s*(January|February|March|April|May|June|July|August|September|October|November|December)"
-                             r"(?:/(\w+))?\s*\n\s*(\d{1,2})-(\d{1,2})(\*?)(?:\s*\((unscheduled|notation vote)\))?", body):
-            mon1, mon2, d1, d2, star, note = m.groups()
-            if note:
+                             r"(?:/(\w+))?\s*\n\s*(\d{1,2})-(\d{1,2})(\*?)(?:\s*\((unscheduled|notation vote)\))?(\s*Monetary Policy Strategy Meeting)?", body):
+            mon1, mon2, d1, d2, star, note, strategy = m.groups()
+            if note or strategy:   # a strategy meeting (Oct 2027) ends without a rate decision
                 continue
             end_m = month_num(mon2) if mon2 else month_num(mon1)
             out.append({"date": _d(year, end_m, d2), "days": f"{d1}-{d2}",
@@ -39,7 +42,7 @@ def ecb() -> list[dict]:
     out = {}
     cal = "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
     t = html_to_text(fetch(cal, "ECB:calendar"))
-    for m in re.finditer(r"(\d{2})/(\d{2})/(\d{4})\s*\n?\s*Governing Council of the ECB: monetary policy meeting[^\n]*\(Day 2\)", t):
+    for m in re.finditer(r"(\d{2})/(\d{2})/(\d{4})\s*\n?\s*Governing Council of the ECB: monetary policy meeting[^\n]*(?:\(Day 2\)|followed by press conference)", t):
         d, mo, y = m.groups()
         out[_d(y, mo, d)] = {"date": _d(y, mo, d), "flags": ["Press conference"], "src": cal}
     # Past meetings: the archive of monetary policy decision press releases.
@@ -101,7 +104,7 @@ def boj() -> list[dict]:
 
 def bok() -> list[dict]:
     out = []
-    for y in (2025, 2026, 2027):
+    for y in range(2025, dt.date.today().year + 2):
         url = f"https://www.bok.or.kr/portal/singl/crncyPolicyDrcMtg/listYear.do?mtgSe=A&menuNo=200755&pYear={y}"
         try:
             t = html_to_text(fetch(url, "BOK:schedule"))
@@ -140,7 +143,7 @@ def bnm() -> list[dict]:
     """Past decisions from BNM's official API; the year's schedule from the
     Monetary Policy Statement that announced it (seeded)."""
     out = []
-    for y in (2025, 2026):
+    for y in range(2025, dt.date.today().year + 1):
         url = f"https://api.bnm.gov.my/public/opr/year/{y}"
         try:
             import json
@@ -175,8 +178,23 @@ def bi() -> list[dict]:
 
 def cbc() -> list[dict]:
     """Quarterly Board decisions, from the CBC's English press-release archive.
-    Each decision page carries its release date and the rate sentence."""
+    Each decision page carries its release date and the rate sentence (kept in
+    data/official_cache.json once read). Next year's dates come from the
+    'Provisional Schedule of Monetary Policy Meetings' release."""
+    from .rates import _cached
     out, seen = [], set()
+
+    def decision(link: str) -> dict | None:
+        t = re.sub(r"\s+", " ", html_to_text(fetch(link, "CBC:decision-page")))
+        rd = re.search(r"Release Date: (\w+) (\d{1,2}), (\d{4})", t)
+        rate = re.search(r"The Board decided to (.*?discount rate.*?)\.(?!\d)", t)
+        return {"date": _d(rd[3], month_num(rd[1]), rd[2]), "text": rate[1]} if rd and rate else None
+
+    def year_dates(link: str) -> dict | None:
+        t = re.sub(r"\s+", " ", html_to_text(fetch(link, "CBC:schedule-page")))
+        m = re.search(r"provisional schedule of Monetary Policy Meetings for (\d{4}):((?: " + MON + r" \d{1,2})+)", t)
+        return {"dates": [_d(m[1], month_num(a), b) for a, b in re.findall(MON + r" (\d{1,2})", m[2])]} if m else None
+
     for page in range(1, 7):
         url = f"https://www.cbc.gov.tw/en/lp-448-2-{page}-60.html"
         try:
@@ -190,12 +208,14 @@ def cbc() -> list[dict]:
                 continue
             seen.add(href)
             link = "https://www.cbc.gov.tw" + href if href.startswith("/") else href
-            t = html_to_text(fetch(link, "CBC:decision-page"))
-            rd = re.search(r"Release Date:\s*(January|February|March|April|May|June|July|August|September|October|November|December) (\d{1,2}), (\d{4})", t)
-            rate = re.search(r"The Board decided to ([^.]*discount rate[^.]*)\.", t)
-            if rd:
-                out.append({"date": _d(rd.group(3), month_num(rd.group(1)), rd.group(2)), "flags": [],
-                            "src": link, "decision_text": rate.group(1) if rate else None})
+            res = _cached("cbc", link, decision)
+            if res:
+                out.append({"date": res["date"], "flags": [], "src": link, "decision_text": res["text"]})
+        for href in re.findall(r'<a[^>]+href="([^"]+)"[^>]*title="Provisional Schedule of Monetary Policy Meetings', raw):
+            link = "https://www.cbc.gov.tw" + href if href.startswith("/") else href
+            res = _cached("cbc_schedule", link, year_dates) or {}
+            have = {x["date"] for x in out}
+            out += [{"date": d, "flags": ["Provisional"], "src": link} for d in res.get("dates", []) if d not in have and d > today_sgt().isoformat()]
         if any(re.search(r"\(2024\s*Q", t) for _, t in items):
             break
     return out
@@ -252,6 +272,7 @@ def collect() -> dict[str, list[dict]]:
         if bank.startswith("_"):
             continue
         result[bank] = {e["date"]: dict(e, origin="seed") for e in entries}
+    read_ok = set()
     for bank, fn in PARSERS.items():
         try:
             parsed = fn()
@@ -263,10 +284,26 @@ def collect() -> dict[str, list[dict]]:
         if not parsed:
             LOG.fail(f"{bank}:schedule-parser", "no dates found on the official page (layout change?)")
             continue
+        LOG.ok(f"{bank}:schedule-parser")
+        read_ok.add(bank)
         cur = result.setdefault(bank, {})
         for e in parsed:
             old = cur.get(e["date"], {})
             merged = dict(old, **e, origin="official-page")
             merged["flags"] = sorted(set(old.get("flags", [])) | set(e.get("flags", [])))
             cur[e["date"]] = merged
+    # Meetings already held are kept for good, whatever the page lists now. Future
+    # dates follow the page (a bank may move or cancel them), so the last list
+    # read is used for them only while that page cannot be read.
+    today = today_sgt().isoformat()
+    arch = read_json(ARCHIVE, {}) or {}
+    for bank in PARSERS:
+        cur, old = result.setdefault(bank, {}), arch.get(bank, {})
+        if bank in read_ok:
+            old = {d: e for d, e in old.items() if d <= today}
+            old.update({d: {k: v for k, v in e.items() if k != "origin"} for d, e in cur.items() if e.get("origin") == "official-page"})
+            arch[bank] = old
+        for d, e in old.items():
+            cur.setdefault(d, dict(e, origin="archive"))
+    write_json(ARCHIVE, arch)
     return {b: sorted(v.values(), key=lambda x: x["date"]) for b, v in result.items()}

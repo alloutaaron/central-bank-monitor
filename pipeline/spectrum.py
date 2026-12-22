@@ -53,6 +53,15 @@ def active(m: dict, today: str) -> bool:
     return (not m.get("from") or m["from"] <= today) and (not m.get("until") or m["until"] >= today)
 
 
+def is_voter(m: dict, today: str) -> bool | None:
+    """Fed presidents' votes rotate at the first meeting of the year."""
+    if m.get("voter_from"):
+        return today >= m["voter_from"]
+    if m.get("voter_until"):
+        return today <= m["voter_until"]
+    return m.get("voter")
+
+
 def build(statements: list[dict], today: dt.date) -> dict:
     roster = read_json(ROOT / "seeds" / "members.json", {})
     order = read_json(ROOT / "config" / "banks.json", {})["order"]
@@ -79,7 +88,7 @@ def build(statements: list[dict], today: dt.date) -> dict:
         for m in members:
             sw, w, n, last = acc[m["name"]]
             entry = {"name": m["name"], "role": m.get("role"), "chair": bool(m.get("chair")),
-                     "voter": m.get("voter"), "secondary": bool(m.get("secondary"))}
+                     "voter": is_voter(m, tday), "secondary": bool(m.get("secondary"))}
             if n and w > 0:
                 entry.update(position=round(sw / w, 3), n=n, last=last,
                              weight=round(w, 3))

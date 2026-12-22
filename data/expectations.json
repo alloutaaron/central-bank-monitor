@@ -665,6 +665,20 @@
    "The Korea Times"
   ]
  },
+ "BOK-2026-11-26": {
+  "as_of": "2026-12-22",
+  "basis": "Investing.com: South Korea’s central bank seen raising rates on Thursday, once more next quarter - Reuters poll By Reuters (+2 more)",
+  "dir": 1,
+  "frozen": true,
+  "kind": "polls",
+  "label": "Hike (size not polled)",
+  "move_bp": null,
+  "outlets": [
+   "Bloomberg",
+   "Investing",
+   "The Korea Herald"
+  ]
+ },
  "BOT-2025-06-25": {
   "as_of": "2025-06-25",
   "basis": "Reuters: BoT expected to keep rates steady, cut in Q3",
@@ -818,6 +832,19 @@
    "Philstar.com"
   ]
  },
+ "BSP-2026-12-17": {
+  "as_of": "2026-12-22",
+  "basis": "Inquirer.net: Poll: BSP to cap 2026 with rate hike to 5.75% (+1 more)",
+  "dir": 1,
+  "frozen": true,
+  "kind": "polls",
+  "label": "+25bp",
+  "move_bp": 25.0,
+  "outlets": [
+   "BusinessWorld",
+   "Inquirer.net"
+  ]
+ },
  "CBC-2026-03-19": {
   "as_of": "2026-03-19",
   "basis": "Reuters poll: Taiwan likely to hold rates steady",
@@ -951,6 +978,19 @@
   "outlets": [
    "WSJ",
    "Bloomberg"
+  ]
+ },
+ "ECB-2026-12-17": {
+  "as_of": "2026-12-22",
+  "basis": "Reuters: ECB to hike rates on December 17 and again next quarter, economists say (+1 more)",
+  "dir": 1,
+  "frozen": true,
+  "kind": "polls",
+  "label": "Hike (size not polled)",
+  "move_bp": null,
+  "outlets": [
+   "Malay Mail",
+   "Reuters"
   ]
  },
  "FED-2025-05-07": {

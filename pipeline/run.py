@@ -110,13 +110,14 @@ def refresh(lookback_hours: int = 36, since: str | None = None):
     if hourly:
         ff = consensus.forex_factory()
         ex = consensus.update(ex, recs, today, ff=ff)
+        ex = consensus.add_polls(ex, recs, today)
         store.save_expectations(ex)
         consensus.archive_speeches(ff)
         state["hourly_last"] = now_sgt().isoformat(timespec="minutes")
     store.save_state(state)
     write_json(SNAPSHOT, recs, compact=True)
     # Decisions reported by two or more outlets, shown "per wires" until official data arrives.
-    wire_from = (today - dt.timedelta(days=10)).isoformat()
+    wire_from = (today - dt.timedelta(days=60)).isoformat()   # until official data has it
     watch = rules.wire_decisions(recs, [s for s in store.all_statements(wire_from[:7]) if s["ts"][:10] >= wire_from],
                                  today.isoformat())
     meetings.annotate(recs, ex, watch, today)

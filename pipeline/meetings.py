@@ -36,10 +36,16 @@ class Path_:
         return None
 
 
-def _bp(a: dict | None, b: dict | None) -> int | None:
+def _pts(x: float) -> int | float:
+    """Percentage points -> basis points, keeping halves (Taiwan moves by 12.5)."""
+    v = round(x * 100, 1)
+    return int(v) if v == int(v) else v
+
+
+def _bp(a: dict | None, b: dict | None) -> int | float | None:
     if not a or not b or a.get("mid") is None or b.get("mid") is None:
         return None
-    return int(round((b["mid"] - a["mid"]) * 100))
+    return _pts(b["mid"] - a["mid"])
 
 
 def _fmt_level(bank: str, x: dict | None) -> str | None:
@@ -51,7 +57,28 @@ def _fmt_level(bank: str, x: dict | None) -> str | None:
     return f"{lv}%" if "-" not in str(lv) else f"{lv.replace('-', '–')}%"
 
 
-def build_paths() -> dict[str, Path_]:
+PATHS = ROOT / "data" / "rate_paths.json"   # last good path per bank, used when its site is down
+
+
+def build_paths(sched: dict[str, list[dict]] | None = None) -> dict[str, Path_]:
+    """_read_paths, plus the last good path for any bank whose own source failed
+    this run, so its past decisions stay on the page. `last_obs` stays that of
+    the last good read: meetings since then show no decision, not a guess."""
+    paths = _read_paths(sched or {})
+    kept = read_json(PATHS, {}) or {}
+    for bank in list(rates.OFFICIAL) + ["BOJ", "HKMA"]:
+        p, old = paths.get(bank), kept.get(bank)
+        if p and not all("BIS" in str(x["src"]) for x in p.c):
+            kept[bank] = {"changes": p.c, "last_obs": p.last_obs}
+            LOG.ok(f"{bank}:rate-path")
+        elif old:
+            LOG.fail(f"{bank}:rate-path", "official rates unavailable: showing the last good read")
+            paths[bank] = Path_(old["changes"], old["last_obs"])
+    write_json(PATHS, kept, compact=True)
+    return paths
+
+
+def _read_paths(sched: dict[str, list[dict]]) -> dict[str, Path_]:
     """Best available path per bank: official structured source, then
     hand-verified seeds, then BIS. Each change keeps its source."""
     paths = {}
@@ -99,6 +126,12 @@ def build_paths() -> dict[str, Path_]:
                 if 0 <= (_d(d) - _d(x["date"])).days <= 3 and abs(merged[d]["mid"] - x["mid"]) < 1e-9:
                     merged.pop(d)
             merged[x["date"]] = x
+        if bank == "RBI" and merged:
+            path = Path_(list(merged.values()))
+            seeds_on = {x["date"] for x in seed}
+            for x in rates.rbi_observed([m["date"] for m in sched.get("RBI", [])], lambda d: (path.on(d) or {}).get("mid")):
+                if x["date"] not in seeds_on:
+                    merged[x["date"]] = x
         if merged:
             paths[bank] = Path_(list(merged.values()), max(last or "", max(merged)))
     # BoJ and HKMA: their own decision statements; BIS for the level before
@@ -140,7 +173,9 @@ def build_paths() -> dict[str, Path_]:
     return paths
 
 
-LAG_DAYS = {"FED": 2, "ECB": 7, "BOJ": 7, "HKMA": 2, "PBOC": 2}
+# Days a change can appear after the decision (effective dates; BIS dates RBNZ and
+# BSP moves the day after). A hold is only inferred once data runs past them.
+LAG_DAYS = {"FED": 2, "ECB": 7, "BOJ": 7, "HKMA": 2, "PBOC": 2, "RBNZ": 3, "BSP": 3, "RBI": 3}
 
 
 def _seed_initial(paths: dict[str, Path_]):
@@ -169,7 +204,7 @@ def decision_for(bank: str, date: str, path: Path_ | None, extra: dict) -> tuple
     end = (_d(date) + dt.timedelta(days=lag)).isoformat()
     after = path.change_within(date, end) or path.on(date)
     known = path.last_obs and path.last_obs >= date
-    if bank in ("FED", "ECB", "BOJ", "HKMA") and not path.change_within(date, end):
+    if lag and not path.change_within(date, end):
         known = path.last_obs and path.last_obs >= end
     if not known:
         return before, None
@@ -177,7 +212,7 @@ def decision_for(bank: str, date: str, path: Path_ | None, extra: dict) -> tuple
     if move is None:
         return before, None
     lvl = _fmt_level(bank, after)
-    label = "Hold" + (f" at {lvl}" if lvl else "") if move == 0 else f"{move:+d}bp to {lvl}"
+    label = "Hold" + (f" at {lvl}" if lvl else "") if move == 0 else f"{move:+g}bp to {lvl}"
     return before, {"move_bp": move, "label": label, "level": lvl, "source": after.get("src") if move else (after or {}).get("src"),
                     "source_kind": "official" if "BIS" not in str((after or {}).get("src")) else "BIS"}
 
@@ -199,7 +234,7 @@ def build(today: dt.date | None = None, expectations: dict | None = None, watch:
     expectations = expectations or {}
     watch = watch or {}
     sched = schedules.collect()
-    paths = build_paths()
+    paths = build_paths(sched)
     _seed_initial(paths)
     mas_hist = {}
     try:
@@ -230,8 +265,8 @@ def build(today: dt.date | None = None, expectations: dict | None = None, watch:
                 prev = max((v for k, v in cbc_rates.items() if k < m["date"]), key=lambda v: v["date"], default=None)
                 rec["rate_before"] = f"{prev['level']}%" if prev else None
                 if h:
-                    mv = int(round((h["mid"] - prev["mid"]) * 100)) if prev else 0
-                    rec["decision"] = {"move_bp": mv, "label": ("Hold at " if mv == 0 else f"{mv:+d}bp to ") + f"{h['level']}%",
+                    mv = _pts(h["mid"] - prev["mid"]) if prev else 0
+                    rec["decision"] = {"move_bp": mv, "label": ("Hold at " if mv == 0 else f"{mv:+g}bp to ") + f"{h['level']}%",
                                        "source": h["src"], "source_kind": "official"}
                 else:
                     rec["decision"] = None
@@ -253,13 +288,16 @@ def annotate(recs: list[dict], expectations: dict, watch: dict, today: dt.date) 
     caught up), then status and whether the outcome matched expectations. Run
     again after the language step without re-fetching anything."""
     for rec in recs:
-        if rec["type"] != "meeting":
+        if rec["type"] not in ("meeting", "lpr"):
             continue
-        dec = rec.get("decision_official") or watch.get(rec["id"])
-        rec["decision"] = dec
         ex = expectations.get(rec["id"])
         rec["expected"] = ex
-        rec["status"] = "done" if dec else ("awaiting" if _d(rec["date"]) <= today else "scheduled")
+        if rec["type"] == "lpr":
+            dec = rec.get("decision")
+        else:
+            dec = rec.get("decision_official") or watch.get(rec["id"])
+            rec["decision"] = dec
+            rec["status"] = "done" if dec else ("awaiting" if _d(rec["date"]) <= today else "scheduled")
         rec["matched"] = None
         if dec and ex and dec.get("move_bp") is not None:
             sgn = lambda v: (v > 0) - (v < 0)
@@ -268,7 +306,7 @@ def annotate(recs: list[dict], expectations: dict, watch: dict, today: dt.date) 
                 # direction only (MAS band moves; polls that give no size)
                 rec["matched"] = None if exp_dir is None else exp_dir == sgn(dec["move_bp"])
             else:
-                rec["matched"] = int(ex["move_bp"]) == int(dec["move_bp"])
+                rec["matched"] = abs(ex["move_bp"] - dec["move_bp"]) < 0.1
     return recs
 
 

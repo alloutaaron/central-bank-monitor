@@ -191,6 +191,13 @@
    "change_bp": 0,
    "src": "https://www.rbnz.govt.nz/monetary-policy/monetary-policy-decisions",
    "verified": "2026-10-31"
+  },
+  {
+   "date": "2026-12-09",
+   "level": "3.00",
+   "change_bp": 25,
+   "src": "https://www.rbnz.govt.nz/monetary-policy/monetary-policy-decisions",
+   "verified": "2026-12-22"
   }
  ],
  "BSP": [
@@ -244,6 +251,13 @@
    "verified": "2026-10-22"
   },
   {
+   "date": "2026-03-26",
+   "level": "4.25",
+   "change_bp": 0,
+   "src": "https://www.bsp.gov.ph/SitePages/PriceStability/MonetaryPolicyDecision.aspx",
+   "verified": "2026-12-22"
+  },
+  {
    "date": "2026-04-23",
    "level": "4.50",
    "change_bp": 25,
@@ -270,6 +284,13 @@
    "change_bp": 50,
    "src": "https://www.bsp.gov.ph/SitePages/MediaAndResearch/MediaDisp.aspx?ItemId=8115&MType=MediaReleases",
    "verified": "2026-10-22"
+  },
+  {
+   "date": "2026-12-17",
+   "level": "5.75",
+   "change_bp": 25,
+   "src": "https://www.bsp.gov.ph/SitePages/PriceStability/MonetaryPolicyDecision.aspx",
+   "verified": "2026-12-22"
   }
  ],
  "RBI": [
@@ -307,6 +328,13 @@
    "change_bp": 25,
    "src": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63839",
    "verified": "2026-10-22"
+  },
+  {
+   "date": "2026-12-04",
+   "level": "6.00",
+   "change_bp": 50,
+   "src": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64220",
+   "verified": "2026-12-22"
   }
  ],
  "PBOC_7D": [

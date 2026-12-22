@@ -40,7 +40,8 @@
    "country": "Euro area",
    "tz": "Europe/Berlin",
    "rate_label": "Deposit facility rate",
-   "decision_time": null,
+   "decision_time": "14:15",
+   "time_src": "https://www.ecb.europa.eu/press/govcdec/mopo/html/index.en.html",
    "aliases": [
     "ECB",
     "EUROPEAN CENTRAL BANK",
@@ -230,7 +231,8 @@
    "country": "Australia",
    "tz": "Australia/Sydney",
    "rate_label": "Cash rate target",
-   "decision_time": null,
+   "decision_time": "14:30",
+   "time_src": "https://www.rba.gov.au/monetary-policy/int-rate-decisions/2026/",
    "aliases": [
     "RBA",
     "RESERVE BANK OF AUSTRALIA"

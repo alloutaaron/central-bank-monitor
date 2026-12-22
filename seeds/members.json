@@ -5,7 +5,7 @@
   "src": "https://www.federalreserve.gov/monetarypolicy/fomc.htm",
   "src2": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20260916.htm",
   "verified": "2026-10-22",
-  "note": "All 19 participants shown; 2026 voters marked.",
+  "note": "All 19 participants shown; this year's voters marked.",
   "members": [
    {
     "name": "Kevin Warsh",
@@ -78,7 +78,8 @@
     "voter": true,
     "bio": "Banker. Career at Goldman Sachs from 1993, latterly partner and co-head of global financing; chaired the Treasury Borrowing Advisory Committee.",
     "bio_src": "https://www.clevelandfed.org/people/profiles/h/hammack-beth-m",
-    "bio_verified": "2026-10-28"
+    "bio_verified": "2026-10-28",
+    "voter_until": "2027-01-25"
    },
    {
     "name": "Neel Kashkari",
@@ -86,7 +87,8 @@
     "voter": true,
     "bio": "Banker and former Treasury official. Aerospace engineer, then Goldman Sachs; ran TARP as Treasury assistant secretary (2006–09); later at PIMCO.",
     "bio_src": "https://www.minneapolisfed.org/people/neel-kashkari",
-    "bio_verified": "2026-10-28"
+    "bio_verified": "2026-10-28",
+    "voter_until": "2027-01-25"
    },
    {
     "name": "Lorie K. Logan",
@@ -94,7 +96,8 @@
     "voter": true,
     "bio": "Central banker. Previously manager of the Fed's System Open Market Account and two decades in the New York Fed's Markets Group.",
     "bio_src": "https://www.dallasfed.org/fed/leadership/logan",
-    "bio_verified": "2026-10-28"
+    "bio_verified": "2026-10-28",
+    "voter_until": "2027-01-25"
    },
    {
     "name": "Anna Paulson",
@@ -102,7 +105,8 @@
     "voter": true,
     "bio": "Economist. Previously director of research at the Chicago Fed, which she joined in 2001; earlier taught finance at Northwestern's Kellogg School.",
     "bio_src": "https://www.philadelphiafed.org/our-people/anna-paulson",
-    "bio_verified": "2026-10-28"
+    "bio_verified": "2026-10-28",
+    "voter_until": "2027-01-25"
    },
    {
     "name": "Thomas I. Barkin",
@@ -110,7 +114,8 @@
     "voter": false,
     "bio": "Business executive. Previously senior partner and chief financial officer of McKinsey & Company; not a PhD economist.",
     "bio_src": "https://www.richmondfed.org/about_us/our_leadership/president",
-    "bio_verified": "2026-10-28"
+    "bio_verified": "2026-10-28",
+    "voter_from": "2027-01-26"
    },
    {
     "name": "Mary C. Daly",
@@ -118,7 +123,8 @@
     "voter": false,
     "bio": "Economist. Labour economist; previously director of research at the San Francisco Fed, which she joined in 1996.",
     "bio_src": "https://www.frbsf.org/about-us/our-district/leadership/office-of-the-president/",
-    "bio_verified": "2026-10-28"
+    "bio_verified": "2026-10-28",
+    "voter_from": "2027-01-26"
    },
    {
     "name": "Austan D. Goolsbee",
@@ -126,7 +132,8 @@
     "voter": false,
     "bio": "Economist and academic. Professor at Chicago Booth for 28 years; chaired the Council of Economic Advisers (2009–11).",
     "bio_src": "https://www.chicagofed.org/utilities/about-us/office-of-the-president/office-of-the-president-home",
-    "bio_verified": "2026-10-28"
+    "bio_verified": "2026-10-28",
+    "voter_from": "2027-01-26"
    },
    {
     "name": "Cheryl L. Venable",
@@ -134,7 +141,8 @@
     "voter": false,
     "bio": "Central banker (operations). Fed career since 1991 in payments and operations; Atlanta Fed first vice president and COO before becoming interim president.",
     "bio_src": "https://www.atlantafed.org/who-we-are/people/executive-leadership-committee/cheryl-venable",
-    "bio_verified": "2026-10-28"
+    "bio_verified": "2026-10-28",
+    "voter_from": "2027-01-26"
    },
    {
     "name": "Susan M. Collins",

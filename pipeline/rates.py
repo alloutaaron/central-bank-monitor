@@ -194,7 +194,9 @@ def cbc(meetings: list[dict]) -> list[dict]:
     out = []
     for e in meetings:
         txt = e.get("decision_text") or ""
-        m = re.search(r"discount rate[^%]*?(?:unchanged at|to) ([\d.]+)%", txt)
+        # "keep the discount rate, ... unchanged at 2%, 2.375%, and 4.25%" or "raise the
+        # discount rate, ... from 2%, 2.375%, and 4.25% to 2.125%, 2.5%, and 4.375%"
+        m = re.search(r"unchanged at ([\d.]+)%", txt) or re.search(r"% to ([\d.]+)%", txt) or re.search(r"percentage points? to ([\d.]+)%", txt)
         if m:
             out.append({"date": e["date"], "level": _fmt(float(m.group(1))),
                         "mid": float(m.group(1)), "kind": "decision", "src": e["src"]})
@@ -350,6 +352,34 @@ def ecb_decisions() -> list[dict]:
             lvl = float(res["level"])
             out.append({"date": f"20{day[1]}-{day[2]}-{day[3]}", "level": f"{lvl:.2f}", "mid": lvl, "kind": "decision", "src": url})
     return sorted(out, key=lambda x: x["date"])
+
+
+def rbi_current() -> float | None:
+    """The policy repo rate shown today in 'Current Rates' on RBI's home page."""
+    t = re.sub(r"\s+", " ", html_to_text(fetch("https://www.rbi.org.in/", "RBI:current-rate")))
+    m = re.search(r"Policy Repo Rate\s*:\s*([\d.]+)%", t)
+    if not m:
+        LOG.fail("RBI:current-rate", "policy repo rate not found on the home page (layout change?)")
+    return float(m[1]) if m else None
+
+
+def rbi_observed(meetings: list[str], level_before) -> list[dict]:
+    """Outcome of each recent RBI meeting read from that home-page rate, from the
+    day after the meeting. Kept in the cache, because the page shows only today's
+    rate. `level_before(day)` gives the known rate going into a meeting."""
+    cache = read_json(CACHE, {}) or {}
+    seen = cache.setdefault("rbi_observed", {})
+    held = [d for d in meetings if d < today_sgt().isoformat()]
+    # Older than 20 days: a change could be an off-cycle one, so it is not tied to the meeting.
+    if held and held[-1] not in seen and (today_sgt() - dt.date.fromisoformat(held[-1])).days <= 20 and level_before(held[-1]) is not None:
+        try:
+            lvl = rbi_current()
+        except FetchError:
+            lvl = None
+        if lvl is not None:
+            seen[held[-1]] = lvl
+            write_json(CACHE, cache)
+    return [{"date": d, "level": _fmt(v), "mid": v, "kind": "decision", "src": "https://www.rbi.org.in/"} for d, v in seen.items()]
 
 
 OFFICIAL = {"FED": fed, "ECB": ecb, "BOE": boe, "BOK": bok, "BNM": bnm, "BI": bi, "BOT": bot, "RBA": rba}

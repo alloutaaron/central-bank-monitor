@@ -41,6 +41,8 @@ COMMON = {
     "wang", "yang", "kang", "ding", "chang", "liao", "chin", "chew", "shin", "hwang", "kumar", "singh", "gupta",
     "santos", "pereira", "hansen", "ross", "moulin", "logan", "daly", "barr", "bailey", "hauser", "kent", "jones",
     "hunter", "conway", "venable", "wilkinson", "gourley", "hewson", "jefferson", "powell", "waller", "schmid",
+    # given names used as keys because the member has no surname (Malaysia)
+    "adnan", "aznan", "rasheed", "abdul", "khalid", "alias", "iqbal", "zahid", "ismail", "endut",
 }
 FIRST_NAMES = {
     "alan", "alberto", "alexander", "alvaro", "austan", "benjamin", "beth", "boris", "bruce", "carl", "carolyn", "catherine",
@@ -67,7 +69,8 @@ PREFIX = re.compile(r"^([^:]{2,45}):|^(.{2,40}?)\s+(?:says?|said)\b", re.I)
 # "..., SOMEONE says" -- the closing words say who is speaking.
 SUFFIX = re.compile(r",\s*([^,]{2,40}?)\s+(?:says|said)\W*$", re.I)
 # News about a member (succession, nomination, hearings) rather than something they said.
-ABOUT = re.compile(r"\b(?:successor|replacement|nominat\w*|nominee|confirmation|hearing on)\b", re.I)
+ABOUT = re.compile(r"\b(?:successor|replacement|nominat\w*|nominee|confirmation|hearing(?! (?:reports|from|that|more|a lot))|playbook|(?:criminal )?probe|oust\w*|"
+                   r"fir(?:e|es|ed|ing) (?:her|him|cook|powell|warsh)|wants .{0,30}\bout)\b|^(?:Trump|White House|Bessent)\b", re.I)
 # A decision: the bank's name, at most two words, the decision verb, then the rate within a few words.
 DECIDES = (r"\W*(?:[\w'’.-]+\W+){0,2}?(?:" + DECISION.pattern + r"|\b(?:left|kept|held|raised|hiked|lowered|pauses?|paused|puts?))" +
            r"\b.{0,40}?(?:\b(?:rates?|OCR|repo|policy|base rate|bank rate|S\$NEER)\b|steady|unchanged|on hold|fire)")
@@ -114,6 +117,8 @@ def decision_bank(text: str) -> str | None:
     one that is merely mentioned ('Fed officials make case for rate hikes')."""
     for bank in banks_in(text):
         for m in re.finditer(ALIASES[bank], text):
+            if re.search(r"\b(?:follow(?:s|ing)?|track(?:s|ing)?|match(?:es|ing)?|mirror(?:s|ing)?)(?: the)?(?: US)?\s*$", text[:m.start()], re.I):
+                continue   # "Hong Kong follows Federal Reserve and raises ...": not the Fed's decision
             if re.match(DECIDES, text[m.end():], re.I):
                 return bank
     return None
@@ -209,9 +214,12 @@ UP = re.compile(r"raise|hike|lift|increase|rise", re.I)
 
 def wire_move(text: str) -> tuple[int, float | None] | None:
     """(move in bp, level after if stated) from a decision headline, or None."""
-    lvl = AT_LEVEL.search(text)
-    lvl = float(lvl[1]) if lvl else None
     m = MOVE.search(text)
+    # Read the level only from the part of the headline that states the move:
+    # "hikes repo rate by 50 bps, raises FY27 projection to 5.3%" is not a rate of 5.3%.
+    start = m.start() if m else 0
+    lvl = AT_LEVEL.search(re.split(r"[,;]\s", text[start:])[0] if m else text)
+    lvl = float(lvl[1]) if lvl else None
     if m:
         bp = int(m[2]) if m[2] else (25 if m[3].lower() == "quarter" else 50)
         return (bp if UP.match(m[1] or m[4]) else -bp), lvl

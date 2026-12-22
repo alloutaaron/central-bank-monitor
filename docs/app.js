@@ -11,6 +11,8 @@
   const getJSON = async url => { const r = await fetch(url, { cache: "no-cache" }); if (!r.ok) throw new Error(url); return r.json(); };
   const dmy = iso => { const [y, m, d] = iso.split("-").map(Number); return `${String(d).padStart(2, "0")} ${MON[m - 1]} ${y}`; };
   const dm = iso => { const [, m, d] = iso.split("-").map(Number); return `${String(d).padStart(2, "0")} ${MON[m - 1]}`; };
+  /* A past date from another year carries its year, so an old move never reads as recent. */
+  const dmPast = iso => iso.slice(0, 4) === S.meta.today.slice(0, 4) ? dm(iso) : dmy(iso);
   const short = c => (S.banks[c] || {}).short || c;
   const dirOf = mv => mv == null ? null : mv > 0 ? "up" : mv < 0 ? "dn" : "hd";
   const G = { up: "▲", dn: "▼", hd: "■" };
@@ -47,10 +49,10 @@
     const today = S.meta.today;
     const rows = S.order.map(c => {
       const b = S.banks[c], rate = b.rate, last = b.last, nx = b.next;
-      const lastCell = last ? `<span class="mv ${dirOf(last.move)}">${G[dirOf(last.move)] || ""} ${last.move === 0 ? "Hold" : (last.move > 0 ? "+" : "") + last.move}</span><span class="sub">${dm(last.date)}</span>` : `<span class="exp-tbc">—</span>`;
+      const lastCell = last ? `<span class="mv ${dirOf(last.move)}">${G[dirOf(last.move)] || ""} ${last.move === 0 ? "Hold" : (last.move > 0 ? "+" : "") + last.move}</span><span class="sub">${dmPast(last.date)}</span>` : `<span class="exp-tbc">—</span>`;
       let nextCell = `<span class="exp-tbc">${esc((b.next_note || "TBC"))}</span>`, inCell = "";
       if (nx) {
-        nextCell = `${dm(nx.date)}${nx.time ? " " + nx.time : ""}`;
+        nextCell = `${/^By /.test(b.next_note || "") ? "By " : ""}${dm(nx.date)}${nx.time ? " " + nx.time : ""}`;
         const d = daysBetween(today, nx.date);
         inCell = d <= 0 ? "Today" : `${d}d`;
         nextCell += `<span class="in-inline"> · ${inCell}</span>`;
@@ -65,7 +67,7 @@
         <td class="c-rate"><span class="rate">${rl}</span>${rate && rate.detail ? "" : ` <span class="sub opt">${esc(b.rate_label)}</span>`}</td><td class="c-last"><span class="lbl">Last</span>${lastCell}</td>
         <td class="c-next"><span class="lbl">Next</span>${nextCell}</td><td class="in c-in">${inCell}</td><td class="c-exp"><span class="lbl">Exp</span>${ex}</td></tr>`;
     }).join("");
-    $("#boardTbl").innerHTML = `<thead><tr><th>Bank</th><th>Policy rate</th><th>Last move</th><th>Next decision</th><th>In</th><th>Expected</th></tr></thead><tbody>${rows}</tbody>`;
+    $("#boardTbl").innerHTML = `<thead><tr><th>Bank</th><th>Policy rate</th><th>Last decision</th><th>Next decision</th><th>In</th><th>Expected</th></tr></thead><tbody>${rows}</tbody>`;
     $("#boardTbl").onclick = e => {
       const tr = e.target.closest("tr.brow"); if (!tr) return;
       const c = tr.dataset.c, nx = S.banks[c].next;
@@ -89,6 +91,8 @@
   function line(e) {
     if (e.type === "speech") {
       const m = e.title.match(/([A-Z][\w'’-]+)\s+(Speaks|Testifies)\b/);
+      const o = e.title.match(/^(.+?) – (.+)$/);   // published speech: surname, then its title
+      if (o) return { cls: "sp", txt: `${o[1].split(" ").pop()}: ${o[2]}`, minor: true };
       return { cls: "sp", txt: m ? `${m[1]} ${m[2].toLowerCase()}` : e.title.replace(new RegExp(`^${short(e.bank)}\\s+`, "i"), ""), minor: true };
     }
     if (e.type === "release") return { cls: "rl", txt: e.title, minor: true };
@@ -118,7 +122,7 @@
       const iso = `${key}-${String(d).padStart(2, "0")}`, list = byDay[iso] || [], wd = (lead + d - 1) % 7;
       const shown = list.slice(0, 5).map(e => { const r = line(e);
         return r.minor ? `<div class="ev minor"><span class="c">${esc(short(e.bank))}</span><span class="r">${esc(r.txt)}</span></div>`
-          : `<div class="ev"><span class="chip ${r.cls}">${esc(r.chip)}</span><span class="c">${esc(short(e.bank))}</span>${e.time ? `<span class="t">${e.time}</span>` : ""}</div>`; }).join("");
+          : `<div class="ev"><span class="chip ${r.cls}">${esc(r.chip)}</span><span class="c">${esc(short(e.bank))}</span>${e.time && e.type !== "lpr" ? `<span class="t">${e.time}</span>` : ""}</div>`; }).join("");
       const dots = list.slice(0, 6).map(e => `<i class="${line(e).cls}"></i>`).join("");
       cells.push(`<button class="day${wd > 4 ? " wk" : ""}${iso === S.meta.today ? " today" : ""}${iso === S.sel ? " sel" : ""}" data-d="${iso}" aria-label="${d} ${MON[m - 1]}: ${list.length} items">` +
                  `<span class="dn">${d}</span>${shown}${list.length > 5 ? `<span class="more-ev">+${list.length - 5} more</span>` : ""}<span class="dots">${dots}</span></button>`);
@@ -142,7 +146,7 @@
 
   function card(e) {
     const when = e.time ? `${e.time} SGT` + (e.local_date && e.local_date !== e.date ? ` · ${dm(e.local_date)} local` : "") : (e.type === "meeting" ? "Time TBC" : "");
-    if (e.type === "speech") return `<div class="card"><div class="r1"><span><span class="bk">${esc(short(e.bank))}</span> <span class="nm">${esc(e.title)}</span></span><span class="when">${esc(when)}</span></div></div>`;
+    if (e.type === "speech") return `<div class="card"><div class="r1"><span><span class="bk">${esc(short(e.bank))}</span> <span class="nm">${ext(e.url, e.title)}</span></span><span class="when">${esc(when)}</span></div></div>`;
     if (e.type === "release") {
       return `<div class="card"><div class="r1"><span><span class="bk">${esc(short(e.bank))}</span> <span class="nm">${e.url && e.status === "done" ? ext(e.url, e.title) : esc(e.title)}</span></span><span class="when">${e.status === "done" ? "Published" : "Scheduled"}</span></div>
         <dl class="kv">${e.meeting ? `<dt>Meeting</dt><dd>${dmy(e.meeting)}</dd>` : ""}${e.basis && e.status !== "done" ? `<dt>Date from</dt><dd><span class="basis" style="margin:0">${esc(e.basis)}</span></dd>` : ""}</dl></div>`;
@@ -207,7 +211,7 @@
     const code = S.memBank, d = S.members[code] || { members: [] }, b = S.banks[code] || {}, ms = d.members || [];
     $("#memMeta").innerHTML = `<span>${esc(b.name)}${d.committee ? " · " + esc(d.committee) : ""}</span>` +
       (d.verified ? `<span>Membership verified ${dmy(d.verified)}${d.src ? " · " + ext(d.src, "official list") : ""}</span>` : "") +
-      (code === "FED" ? `<span><span class="vt">Voter</span> 2026 FOMC voter</span>` : "") +
+      (code === "FED" ? `<span><span class="vt">Voter</span> Votes at FOMC meetings this year</span>` : "") +
       (d.note ? `<span class="note">${esc(d.note)}</span>` : "");
     if (!ms.length) { $("#memList").innerHTML = `<li class="empty">${esc(d.note || "No policy committee.")}</li>`; return; }
     $("#memList").innerHTML = ms.map((m, i) => {

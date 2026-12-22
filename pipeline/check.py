@@ -5,6 +5,7 @@ It sends nothing: no GitHub issue, no email.
 * a past meeting with no decision 2+ days later (official data and wires silent)
 * a decision still only "per wires" 7+ days later
 * a policy rate that disagrees with BIS once BIS has data after the last decision
+* a bank with no future meeting date on the page (next year's dates not added yet)
 * a source that has been failing for 3+ days
 """
 from __future__ import annotations
@@ -52,9 +53,13 @@ def problems(recs: list[dict], today: dt.date) -> list[dict]:
         if not obs or page is None or not as_of:
             continue
         d, v = obs[-1]
-        if d >= (dt.date.fromisoformat(as_of) + dt.timedelta(days=7)).isoformat() and abs(v - page) > 1e-6:
+        if d >= (dt.date.fromisoformat(as_of) + dt.timedelta(days=3)).isoformat() and abs(v - page) > 1e-6:
             out.append({"key": f"bis:{code}:{d}:{v}", "text": f"{code}: the page shows {b['rate']['level']} but BIS shows {v:g}% on {d}. "
                         "A decision may have been missed or misread."})
+    for code, b in banks.items():
+        if code != "HKMA" and not b.get("next"):   # HKMA has no meetings: it follows the Fed
+            out.append({"key": f"nodates:{code}", "text": f"{b.get('short') or code} has no next meeting date. When the bank publishes its new schedule, "
+                        "add the dates to seeds/meetings.json (with src and verified)."})
     meta = read_json(ROOT / "docs" / "data" / "meta.json", {}) or {}
     for s in meta.get("stale") or []:
         last = (s.get("last_ok") or "")[:10]

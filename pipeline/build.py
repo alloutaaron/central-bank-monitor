@@ -18,6 +18,7 @@ TITLE = {"FED": "FOMC", "ECB": "Governing Council", "BOE": "MPC", "BOJ": "Policy
 # Sources whose official sites refuse automated access: data comes from the
 # fallbacks named here, and the page says so.
 ACCESS_NOTES = {
+    "RBI": "Decisions from the current rate on rbi.org.in the day after each meeting, confirmed by hand; schedule verified by hand",
     "RBNZ": "rbnz.govt.nz blocks automated access: decisions verified by hand, then BIS and wire reports; schedule verified by hand",
     "BSP": "Decisions verified by hand from BSP press releases; new decisions from wire reports and BIS until confirmed; schedule verified by hand",
     "BNM": "bnm.gov.my speech pages block automated access: remarks from news headlines; decisions from BNM's official API",
@@ -51,6 +52,18 @@ def _event(rec: dict) -> dict:
     return ev
 
 
+MAX_DECISION_HEADLINES = 3   # per bank per decision: a big meeting brings a dozen near-identical ones
+
+
+def _speech_title(s: dict) -> str:
+    """'Lane – The next decade ...': the speaker once, then the title."""
+    who, title = s.get("speaker") or "", (s.get("title") or "").strip()
+    sur = who.split()[-1] if who else ""
+    if who:
+        title = re.sub(rf"^(?:{re.escape(who)}|{re.escape(sur)})\s*[:,]\s*", "", title)
+    return f"{who} – {title[:110]}" if who and title else who or title[:110] or "Speech"
+
+
 def _tok(s: str) -> set[str]:
     return set(re.findall(r"[a-z0-9.%]+", s.lower()))
 
@@ -71,8 +84,13 @@ def feed_items(statements: list[dict]) -> list[dict]:
                     break
         if not dup:
             kept.append(s)
-    out = []
+    out, shown = [], {}
     for s in kept:
+        if s.get("type") == "decision":   # oldest first: keep the first few of each decision
+            recent = [t for t in shown.get(s["bank"], []) if (dt.datetime.fromisoformat(s["ts"]) - t).total_seconds() < 72 * 3600]
+            if len(recent) >= MAX_DECISION_HEADLINES:
+                continue
+            shown[s["bank"]] = recent + [dt.datetime.fromisoformat(s["ts"])]
         ts = dt.datetime.fromisoformat(s["ts"]).astimezone(SGT)
         src = "Official" if s.get("kind") == "official" else s.get("source") or ""
         out.append({"id": s["id"], "ts": ts.isoformat(timespec="minutes"), "date_only": bool(s.get("date_only")),
@@ -124,7 +142,7 @@ def members_out(feed: list[dict], today: str) -> dict:
     a short background where one is verified (bio/bio_src in seeds/members.json),
     and their three latest remarks from the feed (matched by name, as the
     spectrum does)."""
-    from .spectrum import active, match_member
+    from .spectrum import active, is_voter, match_member
     roster = read_json(ROOT / "seeds" / "members.json", {})
     out = {}
     for code in CFG["order"]:
@@ -137,16 +155,24 @@ def members_out(feed: list[dict], today: str) -> dict:
                 if m and len(said[m["name"]]) < 3:
                     said[m["name"]].append({k: f.get(k) for k in ("ts", "date_only", "text", "stance", "url", "src")})
         out[code] = {"committee": info.get("committee"), "note": info.get("note"), "verified": info.get("verified"), "src": info.get("src"),
-                     "members": [{"name": m["name"], "role": m.get("role"), "chair": bool(m.get("chair")), "voter": m.get("voter"),
+                     "members": [{"name": m["name"], "role": m.get("role"), "chair": bool(m.get("chair")), "voter": is_voter(m, today),
                                   "bio": m.get("bio"), "bio_src": m.get("bio_src"), "comments": said.get(m["name"], [])}
                                  for m in members]}
     return out
 
 
+# Refused by design from GitHub's network; ACCESS_NOTES tells the reader.
+KNOWN_BLOCKED = {"BNM:official-list"}
+
+
 def stale_list(health: dict) -> list[dict]:
-    out = []
+    """Sources that failed on their latest attempt. Attempts older than a day are
+    left out: nothing uses that source now, so it cannot clear itself."""
+    out, day_ago = [], (now_sgt() - dt.timedelta(days=1)).isoformat()
     for sid, h in sorted(health.items()):
-        if not h.get("ok"):
+        if sid in KNOWN_BLOCKED and "HTTP 403" in (h.get("error") or ""):
+            continue
+        if not h.get("ok") and (h.get("last_run") or "") >= day_ago:
             out.append({"source": sid, "last_ok": h.get("last_ok"), "error": (h.get("error") or "")[:160]})
     return out
 
@@ -159,13 +185,24 @@ def write_site(recs, statements, spec, health, today: dt.date, refreshed: str | 
     for r in recs:
         ev = _event(r)
         cal[ev["date"][:7]].append(ev)
+    # A speech both scheduled (with a time) and published is shown once, with its title and time.
+    published = defaultdict(list)
+    for s in statements:
+        if s.get("kind") == "official" and s.get("relevant") and s.get("speaker"):
+            published[(s["bank"], s["ts"][:10])].append(s)
+    times = {}
     for sp in read_json(ROOT / "data" / "scheduled_speeches.json", []) or []:
+        sur = re.search(r"([^\s]+)\s+(?:Speaks|Testifies)", sp["title"])
+        hit = next((s for s in published[(sp["bank"], sp["ts"][:10])] if sur and s["id"] not in times and s["speaker"].split()[-1] == sur[1]), None)
+        if hit:
+            times[hit["id"]] = sp["ts"][11:16]
+            continue
         cal[sp["ts"][:7]].append({"id": f"sp-{sp['bank']}-{sp['ts']}", "bank": sp["bank"], "type": "speech", "date": sp["ts"][:10],
                                   "time": sp["ts"][11:16], "title": sp["title"], "status": "done" if sp["ts"][:10] < tday else "scheduled"})
     for s in statements:
         if s.get("kind") == "official" and s.get("relevant") and s.get("bank") not in (None, "NONE"):
-            cal[s["ts"][:7]].append({"id": f"sp-{s['id']}", "bank": s["bank"], "type": "speech", "date": s["ts"][:10], "time": None,
-                                     "title": (s.get("speaker") or "Official") + (" – " + s["title"][:80] if s.get("title") else ""),
+            cal[s["ts"][:7]].append({"id": f"sp-{s['id']}", "bank": s["bank"], "type": "speech", "date": s["ts"][:10], "time": times.get(s["id"]),
+                                     "title": _speech_title(s), "url": s.get("url"),
                                      "status": "done", "stance": s.get("stance")})
     months_cal = sorted(cal)
     for mth, evs in cal.items():
