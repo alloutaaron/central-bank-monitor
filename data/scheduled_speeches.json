@@ -992,5 +992,12 @@
   "src": "Forex Factory calendar",
   "title": "BOJ Gov Ueda Speaks",
   "ts": "2026-12-24T12:35+08:00"
+ },
+ {
+  "bank": "FED",
+  "impact": "Medium",
+  "src": "Forex Factory calendar",
+  "title": "President Trump Speaks",
+  "ts": "2026-12-28T22:30+08:00"
  }
 ]
