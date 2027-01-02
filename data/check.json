@@ -27,7 +27,9 @@
   "awaiting:RBNZ-2025-02-19",
   "nodates:BI",
   "nodates:BSP",
-  "stale:BIS:policy-rates"
+  "stale:BIS:policy-rates",
+  "stale:BOJ:rate-path",
+  "stale:BOJ:statements"
  ],
- "updated": "2027-01-02T23:49+08:00"
+ "updated": "2027-01-03T00:04+08:00"
 }
