@@ -999,5 +999,12 @@
   "src": "Forex Factory calendar",
   "title": "President Trump Speaks",
   "ts": "2026-12-28T22:30+08:00"
+ },
+ {
+  "bank": "FED",
+  "impact": "Medium",
+  "src": "Forex Factory calendar",
+  "title": "President Trump Speaks",
+  "ts": "2027-01-02T22:00+08:00"
  }
 ]
